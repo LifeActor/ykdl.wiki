@@ -29,3 +29,15 @@ TODO
 
 2.使用ykdl
 * python -m ykdl -h 查看使用帮助
+
+##依赖安装
+
+1.FFMPEG
+* https://ffmpeg.zeranoe.com/builds/ 下载 static build
+* 解压缩，把 bin/ 下面的文件复制到 c:/windows/system32/  为了让ykdl找到它。
+* 注：如果你知道怎么修改windows 的PATH变量，可以把ffmpeg/bin 加入到PATH中，就不用复制到c:/windows/system32/
+
+2.MPV 推荐播放器
+* https://mpv.srsfckn.biz/ 根据机器类型下载
+* 解压缩，把 mpv.com mpv.exe 复制到 c:/windows/system32/  为了让ykdl找到它。
+* 注：如果你知道怎么修改windows 的PATH变量，可以把mpv 加入到PATH中，就不用复制到c:/windows/system32/
