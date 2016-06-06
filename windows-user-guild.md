@@ -2,7 +2,7 @@
 
 ##安装python (推荐python3)
 * https://www.python.org/downloads/release/python-351/
-* 安装时选择“ADD Python3.5 to PATH”
+* **安装时选择“ADD Python3.5 to PATH”**
 
 ## 安装
 ### 预编译EXE应用程序
@@ -25,10 +25,11 @@ TODO
 1.打开“命令行窗口”
 * 快捷键：win + R
 * 输入 cmd，回车
-* 输入 `chcp 65001`
 
-2.使用ykdl
+2.使用ykdl, 在‘命令行窗口’内
 * python -m ykdl -h 查看使用帮助
+* python -m ykdl URL 下载视频
+* python -m ykdl URL -p mpv 直接播放视频
 
 ##依赖安装
 
