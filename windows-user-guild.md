@@ -24,7 +24,7 @@
 * `python setup.py`
 
 3.更新
-* git: git pull
+* git: git pull， 并安装
 * ZIP: 重新下载新的包，并安装
 
 ## 使用
