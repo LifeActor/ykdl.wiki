@@ -32,4 +32,3 @@
 | weibo    |    video | |
 |阳光tv，isuntv| video |  台湾视频|
 |miaopai | video | |
-|youtube | video | 目前算法可用，代码没有适配，需要请提需求 |
