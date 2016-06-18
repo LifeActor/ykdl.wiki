@@ -32,3 +32,4 @@
 | weibo    |    video | |
 |阳光tv，isuntv| video |  台湾视频|
 |miaopai | video | |
+|嵌入视频网站| video | 支持以下网站 优酷，土豆，QQ，搜狐，酷6，网易，爱奇艺，凤凰视频，微博视频 的视频嵌入|
