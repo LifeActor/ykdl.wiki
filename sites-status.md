@@ -33,6 +33,4 @@
 |风行|  video|   只能解析得到广告 https://github.com/soimort/you-get/issues/1184| 
 |阳光tv，isuntv| video |  台湾视频|
 |miaopai | video | |
-|magisto | video | 国外视频|
-|soundclude | audio| 国外音频网站|
 |youtube | video | 目前算法可用，代码没有适配，需要请提需求 |
