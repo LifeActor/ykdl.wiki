@@ -22,7 +22,7 @@
 |  douban  |    Audio        |                       |
 |  huya    |   Video,Live    |                       |
 |  leTv    |   Video,Live    |                       |
-|  mgtv    |    Video        | 和网页播放一样会卡住|
+|  mgtv    |    Video        | 因下载速度过快而卡住，实现限速？|
 |  bobo    |    Live         |                       |
 |  douyu   |    Live         |                       |
 | longzhu  |    Live         |                       |
