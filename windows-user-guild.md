@@ -8,6 +8,8 @@
 ### 预编译EXE应用程序
 [release](https://github.com/zhangn1985/ykdl/releases) 页面上有预编译的独立EXE应用程序。
 
+请下载ykdl-VERSION-full.zip (64bit) 或ykdl_win32-VERSION-full.zip (32bit). 其中内置FFMPEG和MPV等依赖程序。
+
 ### pip
 
 `pip install ykdl`
