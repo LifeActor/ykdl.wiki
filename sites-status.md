@@ -9,7 +9,7 @@
 |  cctv    |    Video        |                       |
 |  tudou   |    Video        |不支持播放列表，播放器的UA必须是空  |
 |  iqilu   |    Video        |                       |
-|  iqiyi   |    Video        |                       |
+|  iqiyi   |    Video        |    已失效           |
 |  joy     |    Video        | 激动网经常挂掉   |
 |  ku6     |    Video        |                       |
 |  kuwo    |    Video        |                       |
