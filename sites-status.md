@@ -1,7 +1,7 @@
 
 |   site   |    ability      |    comment                                        |
 |----------|-----------------|---------------------------------------------------|
-|  YouKu   |    Video        | 支持播放列表可能有bug                           |
+|  YouKu   |    Video        |                            |
 |  Acfun   |    Video        |                                                   |
 | Bilibili |   Video,Live    | 有时会卡住，有坏掉的风险            |
 |   163    |Video,Audio,Live |                       |
