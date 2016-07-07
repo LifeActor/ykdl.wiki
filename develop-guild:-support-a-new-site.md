@@ -1,4 +1,14 @@
 ## VideoEctractor
+
+* prepare:
+
+解析单个视频的函数，必须重载，需要返回一个`VideoInfo`的实例
+
+* prepare_list:
+
+解析播放的函数，需要支持播放列表时重载，需要返回一个`VideoInfo`实例的列表，列表中每一个元素是一个具体的视频信息。
+
+
 ## VideoInfo
 
 * 结构：
