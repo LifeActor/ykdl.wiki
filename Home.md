@@ -38,7 +38,7 @@
 
      可选步骤：
 
-     `python setup install` 安装到系统。
+     `python setup.py install` 安装到系统。
 
 ## 使用
 
@@ -50,13 +50,19 @@
 
      `/usr/lib/python3/site-packages/ykdl/`
 
+     `~/.local/lib/python3/site-packages/ykdl`
+
     `c:\python34\Lib\site-packages\ykdl\`   <--python35的位置不一样
 
-    可执行文件`bin\ykdl`:   <--在windows上这个文件不能直接执行，请稍后
+    可执行文件: 通过setup.py/pip安装的，会由setuptools生成新的可执行文件。和源码中的`bin\ykdl`不同
+
+    例如：
 
     `/usr/bin/ykdl`
 
-     `c:\python34\Script\ykdl`     <--python35的位置不一样
+    `~/.local/bin/ykdl`
+
+     `c:\python34\Script\ykdl.exe`     <--python35的位置不一样
 
 * 使用帮助
 ```
