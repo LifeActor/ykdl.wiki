@@ -8,7 +8,12 @@
 ### 预编译EXE应用程序
 [release](https://github.com/zhangn1985/ykdl/releases) 页面上有预编译的独立EXE应用程序。
 
-请下载ykdl-VERSION-full.zip (64bit for win7 and later) 或ykdl_win32-VERSION-full.zip (32bit for winXP and later). 其中内置FFMPEG和MPV等依赖程序。
+| 文件 | CPU | 兼容性 |
+| ----| ----| -------|
+| ykdl-VERSION-full.zip | 64bit | win7 and later |
+| ykdl_win32-VERSION-full.zip | 32bit | winXP and later|
+
+其中内置FFMPEG和MPV等依赖程序。
 
 点击其中的runme.bat即可运行程序。
 
