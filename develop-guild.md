@@ -1,4 +1,4 @@
-# Base class
+# Basic intro
 
 ## VideoEctractor
 
@@ -29,6 +29,18 @@
 | key | container | video_profile | src | size |
 |-----|-----------|---------------|-----|-------|
 | 来自 stream_types | 具体的视频后缀 flv/mp4/m3u8 | 便于理解的key | 视频真实的链接，是一个列表| 视频的大小，可以是0，或float('inf')|
+
+## 其他模块
+
+| name | usage |
+| ---- | ----- |
+| compact | 兼容性，需要考虑兼容OS差异，py版本差异 |
+| downloader | 内置下载器 |
+| html | urllib.request的简单封装， 用于下载 页面 |
+| match | re 的简单封装， 用于获取 title, vid |
+| wrap | 外部工具的 简单 wrapper, player, ffmpeg |
+| m3u8_wrap | 外部library  m3u8 的简单 wrapper, 用于解析m3u8 |
+| \_\_main\_\_ | 主入口，一个例子，各种乱七八糟的东西 |
 
 # support new sites
 ## implement
