@@ -24,7 +24,11 @@
 
 1, 出现：``UnicodeEncodeError: 'gbk' codec can't encode character '\u2764' in position 29:`` 怎么办？
 
-     这个其实是windows CMD命令行窗口的问题，出现了这个问题需要使用命令：`chcp 65001` 来解决。
+     这个其实一大部分是windows CMD命令行窗口的问题
+
+     另一部分是因为`utf-8` 到 `code page` 之间（自动）转换时，`utf-8`包含了 `code page` 不支持的字符。
+
+     出现了这个问题需要使用命令：`chcp 65001` 来解决。
 
      即使这样，也不能保证输出不乱码。
 
