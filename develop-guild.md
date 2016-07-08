@@ -1,3 +1,5 @@
+# Base class
+
 ## VideoEctractor
 
 * prepare:
@@ -28,6 +30,7 @@
 |-----|-----------|---------------|-----|-------|
 | 来自 stream_types | 具体的视频后缀 flv/mp4/m3u8 | 便于理解的key | 视频真实的链接，是一个列表| 视频的大小，可以是0，或float('inf')|
 
+# support new sites
 ## implement
 ## Tools
 
@@ -37,3 +40,24 @@
   [jpexs-decompiler](https://github.com/jindrapetrik/jpexs-decompiler) (推荐)
 
   [RABCDAsm](https://github.com/CyberShadow/RABCDAsm)
+
+# external develop guild
+
+## things you need to know
+
+* ykdl 是一个可以获取视频**真实**信息的python lib.
+* ykdl 有内置的视频下载方法
+* ykdl.\_\_main\_\_ 是一个使用ykdl的例子
+* ykdl [支持的网站列表](https://github.com/zhangn1985/ykdl/wiki/sites-status)
+
+## 开始
+
+    作为一个library，ykdl被使用的方式只有一个
+
+        `from ykdl.commom import url_to_module`
+
+    其返回值为一个具体的`site`，包含`parse` 和 `parse_playlist`两个方法。
+
+## 接下来？
+
+     你可以自由发挥了。
