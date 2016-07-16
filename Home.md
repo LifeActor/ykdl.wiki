@@ -22,7 +22,7 @@
 
     `pip install ykdl`   <-- python2/默认的python
 
-    `pip3 install ykdl` <-- python3
+    `pip3 install ykdl`  <-- python3
 
     升级只需要加一个`--upgrade`参数。
 
@@ -54,7 +54,7 @@
 
     `c:\python34\Lib\site-packages\ykdl\`   <--python35的位置不一样
 
-    可执行文件: 通过setup.py/pip安装的，会由setuptools生成新的可执行文件。和源码中的`bin\ykdl`不同
+    可执行文件: 通过setup.py/pip安装的，会由setuptools生成新的可执行文件。和源码中的`bin/ykdl`不同
 
     例如：
 
@@ -78,21 +78,20 @@ positional arguments:
 
 optional arguments:
   -h, --help            show this help message and exit
-  -l, --playlist        Download as a playlist.
-  -i, --info            Display the information of videos without downloading.
-  -j, --json            Display info in json format.
-  -m, --merge           merge download video (experimental)
+  -l, --playlist        Download as a playlist. 把输入的URL视为一个播放列表
+  -i, --info            Display the information of videos without downloading. 显示视频URL的信息，并退出
+  -j, --json            Display info in json format. 以Json格式显示信息。
   -F FORMAT, --format FORMAT
-                        Video format code.
+                        Video format code.  指定视频的格式。参数通常是 TD, HD, SD. 默认最高清晰度。具体请看 -i 的输出。
   -o OUTPUT_DIR, --output-dir OUTPUT_DIR
-                        Set the output directory for downloaded videos.
+                        Set the output directory for downloaded videos. 设置下载目录。
   -p PLAYER, --player PLAYER
-                        Directly play the video with PLAYER like mpv
+                        Directly play the video with PLAYER like mpv  使用播放器直接播放，推荐[mpv](mpv.io)
   -s START, --start START
-                        start from INDEX to play/download playlist
-  --proxy PROXY         set proxy HOST:PORT for http(s) transfer
+                        start from INDEX to play/download playlist 配合 -l 使用，从播放列表的第X开始播放。
+  --proxy PROXY         set proxy HOST:PORT for http(s) transfer 设置代理，默认使用系统的http(s)代理
   -t TIMEOUT, --timeout TIMEOUT
-                        set socket timeout seconds, default 60s
+                        set socket timeout seconds, default 60s 设置网络传输的超时时间，默认是60s
 
 
 ```
