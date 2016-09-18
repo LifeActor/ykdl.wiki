@@ -8,7 +8,7 @@
 
     1， pure python library ykdl module: `<PATH>/ykdl`
 
-    2,  可执行文件: `bin/ykdl`
+    2,  可执行文件: `bin/ykdl.py`
 
 
 
@@ -54,15 +54,13 @@
 
     `c:\python34\Lib\site-packages\ykdl\`   <--python35的位置不一样
 
-    可执行文件: 通过setup.py/pip安装的，会由setuptools生成新的可执行文件。和源码中的`bin/ykdl`不同
+    可执行文件: 通过setup.py/pip安装的，会由distutils 将源码中的`bin/ykdl.py`拷贝到系统目录。
 
-    例如：
+    `c:\python34\Scripts\ykdl.py`  <--python35的位置不一样。可以在 `cmd` 窗口中直接输入 `ykdl` 执行
 
-    `/usr/bin/ykdl`
+     `/usr/bin/ykdl.py` 或 `~/.local/bin/ykdl.py` <--Linux
 
-    `~/.local/bin/ykdl`
 
-     `c:\python34\Script\ykdl.exe`     <--python35的位置不一样
 
 * 使用帮助
 ```
