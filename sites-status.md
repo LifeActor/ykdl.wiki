@@ -3,13 +3,13 @@
 |----------|-----------------|---------------------------------------------------|
 |  YouKu   |    Video        |                            |
 |  Acfun   |    Video        |                                                   |
-| Bilibili |   Video,Live    | 有时会卡住，有坏掉的风险            |
+| Bilibili |   Video,Live    |                       |
 |   163    |Video,Audio,Live |                       |
 |   Sohu   |    Video        |有时直接播放会403，需要注意播放器的UA |
 |  cctv    |    Video        |                       |
 |  tudou   |    Video        |不支持播放列表，播放器的UA必须是空  |
 |  iqilu   |    Video        |                       |
-|  iqiyi   |    Video        |    仅支持高清和标清           |
+|  iqiyi   |    Video        |    部分视频仅支持高清和标清           |
 |  joy     |    Video        | 激动网经常挂掉   |
 |  ku6     |    Video        |                       |
 |  kuwo    |    Video        |                       |
