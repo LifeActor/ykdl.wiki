@@ -29,6 +29,8 @@
 |  panda   |    Live         |                       |
 | zhanqi   |    Live         |                       |
 | laifeng  |    Live         |                       |
+| yizhibo  |    Live         |                       |
+| taobao  |    Video         | 刚开始，还未完成 |
 | weibo    |    video | |
 |阳光tv，isuntv| video |  台湾视频|
 |miaopai | video | |
