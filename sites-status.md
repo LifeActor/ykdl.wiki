@@ -24,7 +24,7 @@
 |  leTv    |   Video,Live    |                       |
 |  mgtv    |    Video        | 因下载速度过快而卡住，实现限速？|
 |  bobo    |    Live         |                       |
-|  douyu   |    Live         |                       |
+|  douyu   |    Live, video  |                       |
 | longzhu  |    Live         |                       |
 |  panda   |    Live         |                       |
 | zhanqi   |    Live         |                       |
