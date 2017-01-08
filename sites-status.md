@@ -32,6 +32,7 @@
 | yizhibo  |    Live         |                       |
 | taobao  |    Video         | 刚开始，还未完成 |
 | weibo    |    video | |
+| 看看新闻    |    video | |
 |阳光tv，isuntv| video |  台湾视频|
 |miaopai | video | |
 |huajiao花椒 | live | |
