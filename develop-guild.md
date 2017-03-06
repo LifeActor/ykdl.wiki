@@ -40,7 +40,7 @@
 | match | re 的简单封装， 用于获取 title, vid |
 | wrap | 外部工具的 简单 wrapper, player, ffmpeg |
 | m3u8_wrap | 外部library  m3u8 的简单 wrapper, 用于解析m3u8 |
-| \_\_main\_\_ | 主入口，一个例子，各种乱七八糟的东西 |
+| ykdl.py | 主入口，一个例子，各种乱七八糟的东西 |
 
 # support new sites
 ## implement
@@ -59,7 +59,7 @@
 
 * ykdl 是一个可以获取视频**真实**信息的python lib.
 * ykdl 有内置的视频下载方法
-* ykdl.\_\_main\_\_ 是一个使用ykdl的例子
+* ykdl.py 是一个使用ykdl的例子
 * ykdl [支持的网站列表](https://github.com/zhangn1985/ykdl/wiki/sites-status)
 
 ## 开始
