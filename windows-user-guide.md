@@ -3,7 +3,7 @@
 ##安装python (推荐python3)
 * https://www.python.org/downloads/release/python-351/
 * **安装时选择“ADD Python3.5 to PATH”**
-
+![python 35](https://cloud.githubusercontent.com/assets/832666/23829705/fec321b2-0733-11e7-8a39-adc60de54e54.png)
 ![python3.4.4](https://cloud.githubusercontent.com/assets/832666/23829670/2e5d25b8-0733-11e7-81ae-859de121cc20.png)
 * 保证py文件关联python
 
