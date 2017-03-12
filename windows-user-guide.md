@@ -3,6 +3,9 @@
 ##安装python (推荐python3)
 * https://www.python.org/downloads/release/python-351/
 * **安装时选择“ADD Python3.5 to PATH”**
+* 保证py文件关联python
+
+![python 文件关联](https://cloud.githubusercontent.com/assets/832666/23829538/3013fd18-072f-11e7-8160-deeedb742440.png)
 
 ## 安装
 ### 预编译EXE应用程序
