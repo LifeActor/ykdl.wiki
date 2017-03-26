@@ -15,17 +15,15 @@
 [releases](https://github.com/zhangn1985/ykdl/releases) 页面上有预编译的独立 .exe 可执行文件。
 
 | 文件 | CPU | 兼容性 |
-| ----| ----| -------|
-| ykdl-VERSION-full.zip | 64bit | win7 and later |
-| ykdl.exe | 64bit | win7 and later |
-| ykdl_win32-VERSION-full.zip | 32bit | winXP and later|
-| ykdl_win32.exe | 32bit | winXP and later|
+|:----:|:----:|:----:|
+| ykdl-VERSION-full.zip<br>ykdl.exe | 64bit | Win7 and later |
+| ykdl_win32-VERSION-full.zip<br>ykdl_win32.exe | 32bit | WinXP and later|
 
 ****-VERSION-full.zip 包中内置了 **ffmeg** 和 **mpv** 等依赖程序。
 
 点击其中的`runme.bat`即可运行程序。
 
-### 其他安装方法见 [Wiki首页](https://github.com/zhangn1985/ykdl/wiki)
+### 其他安装方法见 [Wiki 首页](https://github.com/zhangn1985/ykdl/wiki)
 
 ## FAQ
 
@@ -41,7 +39,7 @@
 
      以下是实验结果
 
-| OS  | defualt  | chcp 65001  |
-|-----|----------|-------------|
-| XP 中文版，py3.4  | 无错误，不乱码  | 无错误，显示乱码，下载正常  |
-| win 8.1 英文版, py3.4  | 有错误  | 无错误，显示乱码，下载正常  |
+    |  OS   |  defualt   |  chcp 65001  |
+    |:-----:|:----------:|:------------:|
+    | XP 中文版，py3.4  | 无错误，不乱码  | 无错误，显示乱码，下载正常  |
+    | Win 8.1 英文版, py3.4  | 有错误  | 无错误，显示乱码，下载正常  |
