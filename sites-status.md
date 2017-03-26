@@ -1,42 +1,46 @@
-
-|   site   |    ability      |    comment                                        |
-|----------|-----------------|---------------------------------------------------|
-|  YouKu   |    Video        |                            |
-|  Acfun   |    Video        |                                                   |
-| Bilibili |   Video,Live    |                       |
-|   163    |Video,Audio,Live |                       |
-|   Sohu   |    Video        |有时直接播放会403，需要注意播放器的UA |
-|  cctv    |    Video        |                       |
-|  tudou   |    Video        |不支持播放列表，播放器的UA必须是空  |
-|  iqilu   |    Video        |                       |
-|  iqiyi   |    Video        |    部分视频仅支持高清和标清           |
-|  joy     |    Video        | 激动网经常挂掉   |
-|  ku6     |    Video        |                       |
-|  kuwo    |    Video        |                       |
-|  sina    |    Video        |                       |
-|  qq      |   Video,Live    | 某些视频下载速度慢，没有修复的好办法 |
-| Baomihua |    Video        |                       |
-|  xiami   |    Audio        |                       |
-| yinyuetai|    Video        |                       |
-|  baidu   |    Audio        | 只支持专辑作为播放列表 |
-|  douban  |    Audio        |                       |
-|  huya    |   Video,Live    |                       |
-|  leTv    |   Video,Live    |                       |
-|  mgtv    |    Video        | 因下载速度过快而卡住，实现限速？|
-|  bobo    |    Live         |                       |
-|  douyu   |    Live, video  |                       |
-| longzhu  |    Live         |                       |
-|  panda   |    Live         |                       |
-| zhanqi   |    Live         |                       |
-| laifeng  |    Live         |                       |
-| yizhibo  |    Live         |                       |
-| taobao  |    Video         | 刚开始，还未完成 |
-| weibo    |    video | |
-| 看看新闻    |    video | |
-|阳光tv，isuntv| video |  台湾视频|
-|miaopai | video | |
-|huajiao花椒 | live | |
-|嵌入视频网站| video | 支持以下网站 优酷，土豆，QQ，搜狐，酷6，网易，爱奇艺，凤凰视频，微博视频 的视频嵌入|
+|    Site    |   Videos   |    Live    |   Audios   |  comment   |
+|:----------:|:----------:|:----------:|:----------:|:----------:|
+| 163<br>网易视频<br>网易云音乐 | ✓ | ✓ | ✓ | |
+| AcFun | ✓ | | | |
+| Baidu<br>百度音乐 | | | ✓ | 只支持专辑作为播放列表 |
+| Baomihua<br>爆米花 | ✓ | | | |
+| Bilibili<br>哔哩哔哩 | ✓ | ✓ | | |
+| BoBo娱乐 | | ✓| | |
+| CCTV<br>央视网 | ✓ | | | |
+| douban<br>豆瓣 | | | ✓ | |
+| douyu<br>斗鱼直播 | ✓ | ✓ | | |
+| huajiao<br>花椒直播 | | ✓ | | |
+| huomao<br>火猫直播 | | ✓ | | |
+| huya<br>虎牙直播 | ✓ | ✓ | | |
+| ifeng<br>凤凰视频 | ✓ | | | |
+| iqilu<br>齐鲁网 | ✓ | | | |
+| iqiyi<br>爱奇艺 | ✓ | | | 部分视频仅支持高清和标清 |
+| iSunTV<br>阳光卫视 | ✓ | | | 台湾视频 |
+| joy<br>激动网 | ✓ | | | 激动网经常挂掉 |
+| kankanews<br>看看新闻 | ✓ | | | |
+| ku6<br>酷6网 | ✓ | | | |
+| kuwo<br>酷我音乐 | ✓ | | | |
+| laifeng<br>来疯网 | | ✓ | | |
+| letv<br>乐视 | ✓ | ✓ | | |
+| Lizhi<br>荔枝电台 | | | ✓ | |
+| longzhu<br>龙珠直播 | | ✓ | | |
+| mgtv<br>芒果TV | ✓ | | | 因下载速度过快而卡住，实现限速？|
+| miaopai<br>秒拍 | ✓ | | | |
+| panda<br>熊猫直播 | | ✓ | | |
+| PPTV | ✓ | | | |
+| qq<br>腾讯视频 | ✓ | ✓ | | 某些视频下载速度慢，没有修复的好办法 |
+| quanmin<br>全民直播 | | ✓ | | |
+| sina<br>新浪视频 | ✓ | | | |
+| Sohu<br>搜狐视频 | ✓ | | | 有时直接播放会403，需要注意播放器的UA |
+| taobao<br>淘宝 | ✓ | | | 刚开始，还未完成 |
+| tudou<br>土豆 | ✓ | | | 不支持播放列表，播放器的UA必须是空 |
+| weibo<br>微博 | ✓ | | | |
+| xiami<br>虾米音乐 | | | ✓ | |
+| yinyuetai<br>音悦台 | ✓ | | | |
+| yizhibo<br>一直播 | | ✓ | | |
+| Youku<br>优酷 | ✓ | | | |
+| zhanqi<br>战旗直播 | | ✓ | | |
+| 嵌入视频网站 | ✓ | | | 支持以下网站的视频嵌入<br>优酷，土豆，QQ，搜狐，酷6，网易，爱奇艺，凤凰视频，微博视频 |
 
 对QQ视频的说明：据分析，QQ将旗下视频分为了多个区，每个区有不同的Ckey种子都不一样。而QQ对错误的Ckey非常宽容，于是空的Ckey也能得到正确的视频地址，但是被限速了。
 
