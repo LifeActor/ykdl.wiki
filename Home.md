@@ -103,9 +103,8 @@ optional arguments:
                         Set the output directory for downloaded videos.
                         指定下载视频的保存目录
   -O OUTPUT_NAME, --output-name OUTPUT_NAME
-                        downloaded videos with the NAME you want, don't use
-                        with -l
-                        指定下载视频的文件名，不要与 -l 一起使用
+                        downloaded videos with the NAME you want
+                        指定下载视频的文件名
   -p PLAYER, --player PLAYER
                         Directly play the video with PLAYER like mpv
                         直接使用播放器播放而不是下载，推荐使用[mpv](mpv.io)
