@@ -4,93 +4,133 @@
 
 * 基本结构
 
-    YoukuDownLoader分为两个部分
+    YoukuDownLoader 分为两个部分
 
-    1， pure python library ykdl module: `<PATH>/ykdl`
+  **1**. pure Python library module `ykdl`: `<PATH>/ykdl`
 
-    2,  可执行文件: `bin/ykdl.py`
-
-
+  **2**. 可执行 module `cykdl`: `<PATH>/cykdl`
 
 ## 安装和升级
 
-此处有2种方法
+### 可以通过2种方法进行安装
 
-* 通过 pip
+* **1**. 本项目已经在 pip 上注册，可以使用 pip 安装。
 
-    本项目已经在pip上注册，可以通过pip安装。
+    `pip install ykdl`   <-- Python2 / 默认的 Python
 
-    `pip install ykdl`   <-- python2/默认的python
+    `pip3 install ykdl`  <-- Python3
 
-    `pip3 install ykdl`  <-- python3
-
-    升级只需要加一个`--upgrade`参数。
-
-    通常Linux用户需要加一个 `--user`参数，这样就不要`sudo`权限
+    通常 Linux 用户需要加一个 `--user`参数，这样就不要`sudo`权限
 
     不加`--user`则是安装在系统位置
 
-* 直接下载源代码包：
+* **2**. 直接下载源代码包
 
-     直接下载 [ZIP](https://github.com/zhangn1985/ykdl/archive/master.zip)
+    直接下载 [ZIP](https://github.com/zhangn1985/ykdl/archive/master.zip)
 
-     通过git: git clone https://github.com/zhangn1985/ykdl.git
+    使用 git: git clone https://github.com/zhangn1985/ykdl.git
 
-     可选步骤：
+    可选步骤：
 
-     `python setup.py install` 安装到系统。
+    `python setup.py install` 安装到系统。
 
-## 使用
+### 升级
 
-* 安装之后的文件分布：
+* **1**. 通过 pip 安装的，升级只需要在`pip/pip3 install`后边加一个`--upgrade / -U`参数。
 
-    ykdl module 安装在`PYTHON_LIBRARY_PATH/site-packages`,
+* **2**. 下载源码安装的，升级请重复执行安装步骤。
+
+## 安装之后的文件分布
+
+* `library module`和`可执行 module` 都安装在`PYTHON_LIBRARY_PATH/site-packages`
 
     例如：
 
      `/usr/lib/python3/site-packages/ykdl/`
 
+     `/usr/lib/python3/site-packages/cykdl/`
+
      `~/.local/lib/python3/site-packages/ykdl`
 
-    `c:\python34\Lib\site-packages\ykdl\`   <--python35的位置不一样
+     `~/.local/lib/python3/site-packages/cykdl`
 
-    可执行文件: 通过setup.py/pip安装的，会由distutils 将源码中的`bin/ykdl.py`拷贝到系统目录。
+    `C:\python34\Lib\site-packages\ykdl\`   <--python35/36的位置相似
 
-    `c:\python34\Scripts\ykdl.py`  <--python35的位置不一样。可以在 `cmd` 窗口中直接输入 `ykdl` 执行
+    `C:\python34\Lib\site-packages\cykdl\`   <--python35/36的位置相似
 
-     `/usr/bin/ykdl.py` 或 `~/.local/bin/ykdl.py` <--Linux
+* 可执行文件
 
+    通过`setup.py / pip`安装的，Setuptools 会为`cykdl`生成封装脚本或者 Windows 上的`.exe`可执行文件。
 
+    `C:\python34\Scripts\ykdl.exe`  <--Windows，Python35/36的位置相似。
+
+     `/usr/bin/ykdl` 或 `~/.local/bin/ykdl` <--Linux
+
+## 使用
+
+* 可以在 Windows 的`命令提示符`或者 Linux 的`Terminal`中执行
+
+    `ykdl`或者`python -m cykdl`
 
 * 使用帮助
 ```
-usage: ykdl [-h] [-l] [-i] [-j] [-m] [-F FORMAT] [-o OUTPUT_DIR] [-p PLAYER]
-            [-s START] [--proxy PROXY] [-t TIMEOUT]
-            video_urls [video_urls ...]
+ykdl -h
+usage: __main__.py [-h] [-l] [-i] [-J] [-F FORMAT] [-o OUTPUT_DIR]
+                   [-O OUTPUT_NAME] [-p PLAYER] [--proxy PROXY] [-t TIMEOUT]
+                   [--no-merge] [-s START] [-j JOBS]
+                   video_urls [video_urls ...]
 
-YouKuDownLoader(ykdl 1.1.1.2), a video downloader. Forked form you-get
+YouKuDownLoader(ykdl 1.4.7), a video downloader. Forked form you-get
 0.3.34@soimort
 
 positional arguments:
   video_urls            video urls
+                        要下载视频的网址
 
 optional arguments:
   -h, --help            show this help message and exit
-  -l, --playlist        Download as a playlist. 把输入的URL视为一个播放列表
-  -i, --info            Display the information of videos without downloading. 显示视频URL的信息，并退出
-  -j, --json            Display info in json format. 以Json格式显示信息。
+                        显示本帮助信息并退出
+  -l, --playlist        Download as a playlist.
+                        把输入的 URL 视为一个播放列表
+  -i, --info            Display the information of videos without downloading.
+                        只显示视频信息而不进行下载
+  -J, --json            Display info in json format.
+                        以 json 格式显示视频信息
   -F FORMAT, --format FORMAT
-                        Video format code.  指定视频的格式。参数通常是 TD, HD, SD. 默认最高清晰度。具体请看 -i 的输出。
+                        Video format code.
+                        指定视频的格式。参数通常是 TD, HD, SD, LD。默认最高清晰度。具体请看 -i 的输出。
   -o OUTPUT_DIR, --output-dir OUTPUT_DIR
-                        Set the output directory for downloaded videos. 设置下载目录。
+                        Set the output directory for downloaded videos.
+                        指定下载视频的保存目录
+  -O OUTPUT_NAME, --output-name OUTPUT_NAME
+                        downloaded videos with the NAME you want, don't use
+                        with -l
+                        指定下载视频的文件名，不要与 -l 一起使用
   -p PLAYER, --player PLAYER
-                        Directly play the video with PLAYER like mpv  使用播放器直接播放，推荐[mpv](mpv.io)
-  -s START, --start START
-                        start from INDEX to play/download playlist 配合 -l 使用，从播放列表的第X开始播放。
-  --proxy PROXY         set proxy HOST:PORT for http(s) transfer 设置代理，默认使用系统的http(s)代理
+                        Directly play the video with PLAYER like mpv
+                        直接使用播放器播放而不是下载，推荐使用[mpv](mpv.io)
+  --proxy PROXY         set proxy HOST:PORT for http(s) transfer. default: use
+                        system proxy settings
+                        为下载指定代理 HOST:PORT(主机名:端口号)，默认使用系统代理
   -t TIMEOUT, --timeout TIMEOUT
-                        set socket timeout seconds, default 60s 设置网络传输的超时时间，默认是60s
-
-
+                        set socket timeout seconds, default 60s
+                        设置网络传输超时时长，单位秒。默认为60秒
+  --no-merge            do not merge video slides
+                        不合并视频分片
+  -s START, --start START
+                        start from INDEX to play/download playlist
+                        配合 -l 使用，从播放列表的第 X 项开始播放。
+  -j JOBS, --jobs JOBS  number of jobs for multiprocess download
+                        指定并行下载的视频分片数
 ```
- 
+
+* **系统代理 system proxy settings**
+
+可以在 Windows 的`命令提示符`或者 Linux 的`Terminal`中为`http(s)传输`设置系统代理，方法为
+```
+set http_proxy=HOST:PORT      <--Windows
+set https_proxy=HOST:PORT     <--Windows
+export http_proxy=HOST:PORT   <--Linux
+export https_proxy=HOST:PORT  <--Linux
+```
+只对当前窗口有效
