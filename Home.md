@@ -12,6 +12,12 @@
 
 ## 安装和升级
 
+### Prepation
+
+* 本项目部分功能依赖于`ffmpeg`，请确保您已安装`ffmpeg`并将其添加到了系统环境变量的`path`中
+
+    Windows 用户可从此处下载 [Builds - Zeranoe FFmpeg](https://ffmpeg.zeranoe.com/builds/)
+
 ### 可以通过2种方法进行安装
 
 * **1**. 本项目已经在 pip 上注册，可以使用 pip 安装。
