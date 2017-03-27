@@ -16,8 +16,10 @@
 
 | 文件 | CPU | 兼容性 |
 |:----:|:----:|:----:|
-| ykdl-VERSION-full.zip<br>ykdl.exe | 64bit | Win7 and later |
-| ykdl_win32-VERSION-full.zip<br>ykdl_win32.exe | 32bit | WinXP and later|
+| ykdl-VERSION-full.zip | 64bit | Win7 and later |
+| ykdl.exe | 64bit | Win7 and later |
+| ykdl_win32-VERSION-full.zip | 32bit | WinXP and later|
+| ykdl_win32.exe | 32bit | WinXP and later|
 
 ****-VERSION-full.zip 包中内置了 **ffmeg** 和 **mpv** 等依赖程序。
 
