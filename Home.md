@@ -8,7 +8,7 @@
 
   **1**. pure Python library module `ykdl`: `<PATH>/ykdl`
 
-  **2**. 可执行 module `cykdl`: `<PATH>/cykdl`
+  **2**. 可执行 module `cykdl`: `<PATH>/cykdl`。同时也是调用 library `ykdl` 的编程示例
 
 ## 安装和升级
 
