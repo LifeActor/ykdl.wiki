@@ -9,6 +9,7 @@
 * prepare_list:
 
 解析播放的函数，需要支持播放列表时重载，需要返回一个`VideoInfo`实例的列表，列表中每一个元素是一个具体的视频信息。
+或者用yeild返回一个生成`VideoInfo`的生成器。
 
 
 ## VideoInfo
@@ -69,6 +70,7 @@
         `from ykdl.commom import url_to_module`
 
     其返回值为一个具体的`site`，包含`parse` 和 `parse_playlist`两个方法。
+    调用parse之后，会得到VideoInfo，从而获得视频的信息。
 
 ## 接下来？
 
