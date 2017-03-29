@@ -81,10 +81,10 @@
 * 使用帮助
 ```
 ykdl -h
-usage: __main__.py [-h] [-l] [-i] [-J] [-F FORMAT] [-o OUTPUT_DIR]
-                   [-O OUTPUT_NAME] [-p PLAYER] [--proxy PROXY] [-t TIMEOUT]
-                   [--no-merge] [-s START] [-j JOBS]
-                   video_urls [video_urls ...]
+usage: ykdl [-h] [-l] [-i] [-J] [-F FORMAT] [-o OUTPUT_DIR] [-O OUTPUT_NAME]
+            [-p PLAYER] [--proxy PROXY] [-t TIMEOUT] [--no-merge] [-s START]
+            [-j JOBS]
+            video_urls [video_urls ...]
 
 YouKuDownLoader(ykdl 1.4.7), a video downloader. Forked form you-get
 0.3.34@soimort
