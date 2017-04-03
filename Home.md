@@ -16,15 +16,16 @@
 
 * 本项目部分功能依赖于`ffmpeg`，请确保您已安装`ffmpeg`并将其添加到了系统环境变量的`path`中
 
-    Windows 用户可从此处下载 [Builds - Zeranoe FFmpeg](https://ffmpeg.zeranoe.com/builds/)
+    Windows 用户可从此处 [Builds - Zeranoe FFmpeg](https://ffmpeg.zeranoe.com/builds/) 下载最新稳定版
 
 ### 可以通过2种方法进行安装
 
 * **1**. 本项目已经在 pip 上注册，可以使用 pip 安装。
 
-    `pip install ykdl`   <-- Python2 / 默认的 Python
-
-    `pip3 install ykdl`  <-- Python3
+  ```
+  pip install ykdl`   <-- Python2 / 默认的 Python
+  pip3 install ykdl`  <-- Python3
+  ```
 
     通常 Linux 用户需要加一个 `--user`参数，这样就不要`sudo`权限
 
@@ -32,7 +33,7 @@
 
 * **2**. 直接下载源代码包
 
-    直接下载 [ZIP](https://github.com/zhangn1985/ykdl/archive/master.zip)
+    直接下载 [master.zip](https://github.com/zhangn1985/ykdl/archive/master.zip)
 
     使用 git: git clone https://github.com/zhangn1985/ykdl.git
 
@@ -51,27 +52,27 @@
 * `library module`和`可执行 module` 都安装在`PYTHON_LIBRARY_PATH/site-packages`
 
     例如：
+```
+         /usr/lib/python3/site-packages/ykdl/
 
-     `/usr/lib/python3/site-packages/ykdl/`
+         /usr/lib/python3/site-packages/cykdl/
 
-     `/usr/lib/python3/site-packages/cykdl/`
+         ~/.local/lib/python3/site-packages/ykdl
 
-     `~/.local/lib/python3/site-packages/ykdl`
+         ~/.local/lib/python3/site-packages/cykdl
 
-     `~/.local/lib/python3/site-packages/cykdl`
+         C:\python34\Lib\site-packages\ykdl\    <--python35/36的位置相似
 
-    `C:\python34\Lib\site-packages\ykdl\`   <--python35/36的位置相似
-
-    `C:\python34\Lib\site-packages\cykdl\`   <--python35/36的位置相似
-
+         C:\python34\Lib\site-packages\cykdl\   <--python35/36的位置相似
+```
 * 可执行文件
 
     通过`setup.py / pip`安装的，Setuptools 会为`cykdl`生成封装脚本或者 Windows 上的`.exe`可执行文件。
+```
+    C:\python34\Scripts\ykdl.exe       <--Windows，Python35/36的位置相似。
 
-    `C:\python34\Scripts\ykdl.exe`  <--Windows，Python35/36的位置相似。
-
-     `/usr/bin/ykdl` 或 `~/.local/bin/ykdl` <--Linux
-
+    /usr/bin/ykdl 或 ~/.local/bin/ykdl <--Linux
+```
 ## 使用
 
 * 可以在 Windows 的`命令提示符`或者 Linux 的`Terminal`中执行
@@ -133,9 +134,9 @@ optional arguments:
 
 可以在 Windows 的`命令提示符`或者 Linux 的`Terminal`中为`http(s)传输`设置系统代理，方法为
 ```
-set http_proxy=HOST:PORT      <--Windows
-set https_proxy=HOST:PORT     <--Windows
-export http_proxy=HOST:PORT   <--Linux
-export https_proxy=HOST:PORT  <--Linux
+  set http_proxy=HOST:PORT      <--Windows
+  set https_proxy=HOST:PORT     <--Windows
+  export http_proxy=HOST:PORT   <--Linux
+  export https_proxy=HOST:PORT  <--Linux
 ```
 只对当前窗口有效
