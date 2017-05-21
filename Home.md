@@ -87,7 +87,7 @@ usage: ykdl [-h] [-l] [-i] [-J] [-F FORMAT] [-o OUTPUT_DIR] [-O OUTPUT_NAME]
             [-j JOBS]
             video_urls [video_urls ...]
 
-YouKuDownLoader(ykdl 1.4.7), a video downloader. Forked form you-get
+YouKuDownLoader(ykdl 1.4.9), a video downloader. Forked form you-get
 0.3.34@soimort
 
 positional arguments:
