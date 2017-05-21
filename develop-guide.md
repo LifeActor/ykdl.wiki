@@ -65,13 +65,44 @@
 
 ## 开始
 
-    作为一个library，ykdl被使用的方式只有一个
+### 第一步：
 
-        `from ykdl.commom import url_to_module`
+作为一个library，ykdl被使用的方式只有一个
 
-    其返回值为一个具体的`site`，包含`parse` 和 `parse_playlist`两个方法。
-    调用parse之后，会得到VideoInfo，从而获得视频的信息。
+`from ykdl.commom import url_to_module`
 
-## 接下来？
+### 第二步：
 
-     你可以根据cykdl/__main__.py，自由发挥了。
+`site, new_url = url_to_module(url)`
+
+返回值：
+
+`site`： 解析url的模块
+
+`new_url`：和`url`相同或者是`url`做 http redirection 之后的网址
+
+### 第三步：
+
+如果解析的是一个列表：
+
+`video_list = site.parser_list(new_url)`
+
+返回值：
+
+`video_list` ： 一个`video_info`的列表或者是一个生成`video_info`的生成器
+
+如果解析的是单个视频：
+
+`video = site.parser(new_url)`
+
+返回值：
+
+`video` ： 是一个video_info类型的变量
+
+### 第四步：
+
+根据返回值类型做相应的操作，可以调用内置下载器下载，或者外部下载器，或者是直接调用播放器播放。
+
+## 参考代码
+
+https://github.com/zhangn1985/ykdl/blob/master/cykdl/__main__.py
