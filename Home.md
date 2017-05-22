@@ -23,8 +23,8 @@
 * **1**. 本项目已经在 pip 上注册，可以使用 pip 安装。
 
   ```
-  pip install ykdl`   <-- Python2 / 默认的 Python
-  pip3 install ykdl`  <-- Python3
+  pip install ykdl   <-- Python2 / 默认的 Python
+  pip3 install ykdl  <-- Python3
   ```
 
     通常 Linux 用户需要加一个 `--user`参数，这样就不要`sudo`权限
