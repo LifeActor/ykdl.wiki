@@ -87,7 +87,7 @@ usage: ykdl [-h] [-l] [-i] [-J] [-F FORMAT] [-o OUTPUT_DIR] [-O OUTPUT_NAME]
             [-j JOBS]
             video_urls [video_urls ...]
 
-YouKuDownLoader(ykdl 1.4.9), a video downloader. Forked form you-get
+YouKuDownLoader(ykdl 1.4.10), a video downloader. Forked form you-get
 0.3.34@soimort
 
 positional arguments:
@@ -128,6 +128,8 @@ optional arguments:
                         配合 -l 使用，从播放列表的第 X 项开始播放。
   -j JOBS, --jobs JOBS  number of jobs for multiprocess download
                         指定并行下载的视频分片数
+  --debug               print debug messages from ykdl
+                        打印调试信息
 ```
 
 * **系统代理 system proxy settings**
