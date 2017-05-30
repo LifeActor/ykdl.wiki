@@ -31,21 +31,31 @@
 
     不加`--user`则是安装在系统位置
 
-* **2**. 直接下载源代码包
+* **2**. 下载源代码包
 
-    直接下载 [master.zip](https://github.com/zhangn1985/ykdl/archive/master.zip)
+    1)直接下载 [master.zip](https://github.com/zhangn1985/ykdl/archive/master.zip)，解压后使用
 
-    使用 git: git clone https://github.com/zhangn1985/ykdl.git
+    可选步骤：`python setup.py install` 安装到系统。
 
-    可选步骤：
+    或者`pip / pip3 install https://github.com/zhangn1985/ykdl/archive/master.zip`
 
-    `python setup.py install` 安装到系统。
+    2)使用 git: git clone https://github.com/zhangn1985/ykdl.git
+
+    可选步骤：`python setup.py install` 安装到系统。
+
+    或者`pip / pip3 install git+https://github.com/zhangn1985/ykdl@master`
 
 ### 升级
 
-* **1**. 通过 pip 安装的，升级只需要在`pip/pip3 install`后边加一个`--upgrade / -U`参数。
+* **1**. 通过 pip 安装的，升级只需要在`pip / pip3 install`后边加一个`--upgrade / -U`参数。
 
-* **2**. 下载源码安装的，升级请重复执行安装步骤。
+* **2**. 下载源码安装的，升级请执行以下命令：
+
+    `pip / pip3 install --upgrade / -U https://github.com/zhangn1985/ykdl/archive/master.zip`
+
+    或者
+
+    `pip / pip3 install --upgrade / -U git+https://github.com/zhangn1985/ykdl@master`
 
 ## 安装之后的文件分布
 
