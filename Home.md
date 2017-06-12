@@ -20,6 +20,14 @@
 
 ### 可以通过2种方法进行安装
 
+
+* **0**. 推荐使用 pip 安装本项目，附可行的 pip 安装方法
+
+  ```
+  curl https://bootstrap.pypa.io/get-pip.py | python / python3
+  wget https://bootstrap.pypa.io/get-pip.py -O - | python / python3 -
+  ```
+
 * **1**. 本项目已经在 pip 上注册，可以使用 pip 安装。
 
   ```
