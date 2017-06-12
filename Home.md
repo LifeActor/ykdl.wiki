@@ -25,6 +25,9 @@
 
   ```
   curl https://bootstrap.pypa.io/get-pip.py | python / python3
+
+  或者
+
   wget https://bootstrap.pypa.io/get-pip.py -O - | python / python3 -
   ```
 
