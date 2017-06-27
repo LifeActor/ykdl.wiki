@@ -42,17 +42,19 @@
 
     不加`--user`则是安装在系统位置
 
+  Linux 用户注意：由于本项目依赖pycrypto, 而这个包是dist-packages，要通过系统包管理器（apt-get/yum）安装，否者pip会下载源码编译。
+
 * **2**. 下载源代码包
 
     1)直接下载 [master.zip](https://github.com/zhangn1985/ykdl/archive/master.zip)，解压后使用
 
-    可选步骤：`python setup.py install` 安装到系统。
+    可选步骤：`python setup.py install` 安装到系统。 （需要提前安装好依赖，m3u8, pycrypto(Linux)/pycryptodome(windows)）
 
     或者`pip / pip3 install https://github.com/zhangn1985/ykdl/archive/master.zip`
 
     2)使用 git: git clone https://github.com/zhangn1985/ykdl.git
 
-    可选步骤：`python setup.py install` 安装到系统。
+    可选步骤：`python setup.py install` 安装到系统。（需要提前安装好依赖，m3u8, pycrypto(Linux)/pycryptodome(windows)）
 
     或者`pip / pip3 install git+https://github.com/zhangn1985/ykdl@master`
 
