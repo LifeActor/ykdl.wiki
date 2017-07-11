@@ -18,6 +18,22 @@
 
     Windows 用户可从此处 [Builds - Zeranoe FFmpeg](https://ffmpeg.zeranoe.com/builds/) 下载最新稳定版
 
+* 本项目依赖于如下 Python 库：
+
+    [m3u8](https://github.com/globocom/m3u8)
+
+    [pycrypto](https://github.com/dlitz/pycrypto)（Linux 下），Windows 下为 [pycryptodome](https://github.com/Legrandin/pycryptodome)
+
+* 如果**下载源码**安装，需要先**手动**安装好上述 Python 库，否则 ykdl 无法安装。
+
+    使用 **pip** 安装则会**自动**解决 Python 库的依赖。
+
+* 由于 `pycrypto` 是 dist-packages，需要先使用系统包管理器（如 apt-get，yum，dnf，zypper，pacman ……）安装。
+
+    否则下载源码安装会失败，使用 pip 安装则会下载 `pycrypto` 的源码编译。
+
+    `pycryptodome` 无上述问题。
+
 ### 可以通过2种方法进行安装
 
 
@@ -42,19 +58,17 @@
 
     不加`--user`则是安装在系统位置
 
-  Linux 用户注意：由于本项目依赖pycrypto, 而这个包是dist-packages，要通过系统包管理器（apt-get/yum）安装，否者pip会下载源码编译。
-
 * **2**. 下载源代码包
 
     1)直接下载 [master.zip](https://github.com/zhangn1985/ykdl/archive/master.zip)，解压后使用
 
-    可选步骤：`python setup.py install` 安装到系统。 （需要提前安装好依赖，m3u8, pycrypto(Linux)/pycryptodome(windows)）
+    可选步骤：`python setup.py install` 安装到系统。
 
     或者`pip / pip3 install https://github.com/zhangn1985/ykdl/archive/master.zip`
 
     2)使用 git: git clone https://github.com/zhangn1985/ykdl.git
 
-    可选步骤：`python setup.py install` 安装到系统。（需要提前安装好依赖，m3u8, pycrypto(Linux)/pycryptodome(windows)）
+    可选步骤：`python setup.py install` 安装到系统。
 
     或者`pip / pip3 install git+https://github.com/zhangn1985/ykdl@master`
 
