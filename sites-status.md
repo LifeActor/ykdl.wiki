@@ -8,7 +8,7 @@
 | Bilibili<br>[哔哩哔哩](https://www.bilibili.com/) | ✓ | ✓ | | |
 | CCTV<br>[央视网](http://www.cctv.com/) | ✓ | | | |
 | CNTV<br>[中国网络电视台](http://www.cntv.cn/) | ✓ | | | |
-| douban<br>豆瓣 | | | ✓ | |
+| Douban Music<br>[豆瓣音乐](https://music.douban.com/) | | | ✓ | |
 | Douyu<br>[斗鱼直播](https://www.douyu.com/) | ✓ | ✓ | | |
 | Huajiao<br>[花椒直播](http://www.huajiao.com/) | | ✓ | | |
 | Huomao<br>[火猫直播](https://www.huomao.com/) | | ✓ | | |
