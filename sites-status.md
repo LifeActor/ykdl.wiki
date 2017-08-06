@@ -1,11 +1,10 @@
 |    Site    |   Videos   |    Live    |   Audios   |  comment   |
 |:----------:|:----------:|:----------:|:----------:|:----------:|
-| 163<br>[网易视频](http://v.163.com/)<br>[网易云音乐](http://music.163.com/) | ✓ | | ✓ | |
-| 163<br>[网易CC直播](http://cc.163.com/)<br>[网易BoBo](http://www.bobo.com/) | | ✓ | | |
 | [AcFun弹幕视频网](http://www.acfun.cn/) | ✓ | | | |
 | Baidu Music<br>[百度音乐](http://music.baidu.com/) | | | ✓ | 只支持专辑作为播放列表 |
 | Baomihua<br>[爆米花视频](http://www.baomihua.com/) | ✓ | | | |
 | Bilibili<br>[哔哩哔哩](https://www.bilibili.com/) | ✓ | ✓ | | |
+| [网易BoBo](http://www.bobo.com/) | | ✓ | | |
 | CCTV<br>[央视网](http://www.cctv.com/) | ✓ | | | |
 | CNTV<br>[中国网络电视台](http://www.cntv.cn/) | ✓ | | | |
 | Douban Music<br>[豆瓣音乐](https://music.douban.com/) | | | ✓ | |
@@ -26,14 +25,14 @@
 | Longzhu<br>[龙珠直播](http://longzhu.com/) | | ✓ | | |
 | Mango TV / mgtv<br>[芒果TV](http://www.mgtv.com/) | ✓ | | | 因下载速度过快而卡住，实现限速？|
 | Miaopai<br>[秒拍](https://www.miaopai.com/) | ✓ | | | |
+| NetEase<br>[网易视频](http://v.163.com/)<br>[网易CC直播](http://cc.163.com/)<br>[网易云音乐](http://music.163.com/) | ✓ | ✓ | ✓ | |
 | Panda<br>[熊猫直播](https://www.panda.tv/) | | ✓ | | |
 | [PPTV聚力视频](http://www.pptv.com/) | ✓ | | | |
 | QQ<br>[腾讯视频](https://v.qq.com/) | ✓ | ✓ | | 某些视频下载速度慢，没有修复的好办法 |
 | Quanmin<br>[全民直播](https://www.quanmin.tv/) | | ✓ | | |
 | sina video<br>[新浪视频](http://video.sina.com.cn/) | ✓ | | | |
 | Sohu<br>[搜狐视频](http://tv.sohu.com/) | ✓ | | | 有时直接播放会403，需要注意播放器的UA |
-| Taobao<br>[淘宝](https://www.taobao.com/) | ✓ | | | 刚开始，还未完成 https://github.com/zhangn1985/ykdl/issues/30 |
-| Tmall<br>[天猫](https://www.tmall.com/) | ✓ | | | 刚开始，还未完成 https://github.com/zhangn1985/ykdl/issues/30 |
+| Taobao<br>[淘宝](https://www.taobao.com/)<br>Tmall<br>[天猫](https://www.tmall.com/) | | | | **dropped** https://github.com/zhangn1985/ykdl/issues/30 |
 | Tudou<br>[土豆](https://www.tudou.com/) | ✓ | | | 不支持播放列表，播放器的UA必须是空 |
 | Weibo<br>[微博](http://weibo.com/) | ✓ | | | |
 | Xiami Music<br>[虾米音乐](http://www.xiami.com/) | | | ✓ | |
