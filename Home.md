@@ -135,14 +135,14 @@ optional arguments:
   -h, --help            show this help message and exit
                         显示本帮助信息并退出
   -l, --playlist        Download as a playlist.
-                        把输入的 URL 视为一个播放列表
+                        将所给的视频 URL 作为播放列表进行下载
   -i, --info            Display the information of videos without downloading.
                         只显示视频信息而不进行下载
   -J, --json            Display info in json format.
                         以 json 格式显示视频信息
   -F FORMAT, --format FORMAT
                         Video format code.
-                        指定视频的格式。参数通常是 TD, HD, SD, LD。默认最高清晰度。具体请看 -i 的输出。
+                        指定视频的格式代号。参数通常是 TD, HD, SD, LD。默认最高清晰度。具体请看 -i 的输出。
   -o OUTPUT_DIR, --output-dir OUTPUT_DIR
                         Set the output directory for downloaded videos.
                         指定下载视频的保存目录
@@ -151,10 +151,10 @@ optional arguments:
                         指定下载视频的文件名
   -p PLAYER, --player PLAYER
                         Directly play the video with PLAYER like mpv
-                        直接使用播放器播放而不是下载，推荐使用[mpv](mpv.io)
+                        直接使用播放器播放而不是下载，推荐使用[mpv](https://mpv.io)
   --proxy PROXY         set proxy HOST:PORT for http(s) transfer. default: use
                         system proxy settings
-                        为下载指定代理 HOST:PORT(主机名:端口号)，默认使用系统代理
+                        为下载指定代理 HOST:PORT(主机名:端口号)，默认使用系统的代理设置
   -t TIMEOUT, --timeout TIMEOUT
                         set socket timeout seconds, default 60s
                         设置网络传输超时时长，单位秒。默认为60秒
