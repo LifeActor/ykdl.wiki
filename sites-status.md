@@ -14,7 +14,7 @@
 | Huya<br>[虎牙直播](http://www.huya.com/) | ✓ | ✓ | | |
 | ifeng<br>[凤凰视频](http://v.ifeng.com/) | ✓ | | | |
 | iqilu<br>[齐鲁网](http://www.iqilu.com/) | ✓ | | | |
-| iQiyi<br>[爱奇艺](http://www.iqiyi.com/) | ✓ | | | |
+| iQiyi<br>[爱奇艺](http://www.iqiyi.com/) | ✓ | | | 不支持 VIP 视频 |
 | Joy<br>[激动网](http://www.joy.cn/) | ✓ | | | 激动网经常挂掉 |
 | Kankanews<br>[看看新闻](http://www.kankanews.com/) | ✓ | | | |
 | Ku6<br>[酷6网](http://www.ku6.com/) | ✓ | | | |
