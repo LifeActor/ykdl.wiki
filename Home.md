@@ -34,7 +34,7 @@
 
     `pycryptodome` 无上述问题。
 
-* 对于在`Android`上使用`Termux`的用户，因为`pycrypto`和`pycryptodome`均未提供相应平台的 binary，并且在多数情况下无法成功编译通过
+* 对于在`Android`上使用`Termux`的用户，由于`pycrypto`和`pycryptodome`均未提供相应平台的 binary，并且在多数情况下无法成功编译通过
 
     如果确实需要安装本项目，可以自行修改 [setup.py](https://github.com/zhangn1985/ykdl/blob/master/setup.py#L28-L31)，去掉`pycrypto`的依赖（修改后除无法下载网易云音乐外，无其他影响）
 
