@@ -28,7 +28,7 @@
 
     使用 **pip** 安装则会**自动**解决 Python 库的依赖。
 
-* 由于 `pycrypto` 是 dist-packages，需要先使用系统包管理器（如 apt-get，yum，dnf，zypper，pacman ……）安装。
+* 由于 `pycrypto` 是 dist-packages，需要先使用系统包管理器（如 apt，yum，dnf，zypper，pacman ……）安装。
 
     否则下载源码安装会失败，使用 pip 安装则会下载 `pycrypto` 的源码编译。
 
