@@ -24,9 +24,9 @@
 
     [pycrypto](https://github.com/dlitz/pycrypto)（Linux 下），Windows 下为 [pycryptodome](https://github.com/Legrandin/pycryptodome)
 
-* 如果**下载源码**安装，需要先**手动**安装好上述 Python 库，否则 ykdl 无法安装。
+* 如果**手动下载源码**安装，需要先**手动**安装好上述 Python 库，否则 ykdl 无法安装。
 
-    使用 **pip** 安装则会**自动**解决 Python 库的依赖。
+* 使用 **pip** 下载源码安装则会**自动**解决 Python 库的依赖。
 
 * 由于 `pycrypto` 是 dist-packages，需要先使用系统包管理器（如 apt，yum，dnf，zypper，pacman ……）安装。
 
@@ -40,7 +40,7 @@
 
     具体原因请参考 [#213](https://github.com/zhangn1985/ykdl/issues/213) 及 [#131](https://github.com/zhangn1985/ykdl/issues/131)
 
-### 可以通过2种方法进行安装
+### 可以通过以下方法安装使用
 
 
 * **0**. 推荐使用 pip 安装本项目，附可行的 pip 安装方法
@@ -48,9 +48,7 @@
   ```
   curl https://bootstrap.pypa.io/get-pip.py | python / python3
 
-  或者
-
-  wget https://bootstrap.pypa.io/get-pip.py -O - | python / python3 -
+  或者 wget https://bootstrap.pypa.io/get-pip.py -O - | python / python3 -
   ```
 
 * **1**. 本项目已经在 pip 上注册，可以使用 pip 安装。
@@ -66,29 +64,31 @@
 
 * **2**. 下载源代码包(使用最新开发版)
 
-    1)直接下载 [master.zip](https://github.com/zhangn1985/ykdl/archive/master.zip)，解压后使用
+    2.1 直接下载 [master.zip](https://github.com/zhangn1985/ykdl/archive/master.zip)，解压后使用
 
-    可选步骤：`python setup.py install` 安装到系统。
+    &#160;&#160;&#160;&#160;&#160;&#160;可选步骤：`python setup.py install` 安装到系统。
 
-    或者`pip / pip3 install https://github.com/zhangn1985/ykdl/archive/master.zip`
+    2.2 使用 pip 下载源码安装：`pip / pip3 install https://github.com/zhangn1985/ykdl/archive/master.zip`
 
-    2)使用 git: git clone https://github.com/zhangn1985/ykdl.git
+    2.3 使用 git：git clone https://github.com/zhangn1985/ykdl.git
 
-    可选步骤：`python setup.py install` 安装到系统。
+    &#160;&#160;&#160;&#160;&#160;&#160;可选步骤：`python setup.py install` 安装到系统。
 
-    或者`pip / pip3 install git+https://github.com/zhangn1985/ykdl@master`
+    2.4 使用 pip+git 下载源码安装：`pip / pip3 install git+https://github.com/zhangn1985/ykdl@master`
 
 ### 升级
 
 * **1**. 通过 pip 安装的，升级只需要在`pip / pip3 install`后边加一个`--upgrade / -U`参数。
 
-* **2**. 下载源码安装(使用最新开发版)的，升级请执行以下命令：
+* **2**. 下载源码安装(使用最新开发版)的，升级请根据所使用的安装方法执行以下命令：
 
-    `pip / pip3 install --upgrade / -U https://github.com/zhangn1985/ykdl/archive/master.zip`
+    &#160;&#160;&#160;&#160;2.1 直接下载 [master.zip](https://github.com/zhangn1985/ykdl/archive/master.zip) 升级：请重复安装时的操作
 
-    或者
+    &#160;&#160;&#160;&#160;2.2 使用 pip 升级：`pip / pip3 install --upgrade / -U https://github.com/zhangn1985/ykdl/archive/master.zip`
 
-    `pip / pip3 install --upgrade / -U git+https://github.com/zhangn1985/ykdl@master`
+    &#160;&#160;&#160;&#160;2.3 使用 git 升级：请重复安装时的操作
+
+    &#160;&#160;&#160;&#160;2.4 使用 pip+git 升级：`pip / pip3 install --upgrade / -U git+https://github.com/zhangn1985/ykdl@master`
 
 ## 安装之后的文件分布
 
