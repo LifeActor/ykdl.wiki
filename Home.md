@@ -51,7 +51,7 @@
   或者 wget https://bootstrap.pypa.io/get-pip.py -O - | python / python3 -
   ```
 
-* **1**. 本项目已经在 pip 上注册，可以使用 pip 安装。
+* **1**. 本项目已经在 [PyPI - the Python Package Index](https://pypi.python.org/pypi) 上注册，可以使用 pip 安装。
 
   ```
   pip install ykdl   <-- Python2 / 默认的 Python
