@@ -24,9 +24,9 @@
 
     [pycrypto](https://github.com/dlitz/pycrypto)（Linux 下），Windows 下为 [pycryptodome](https://github.com/Legrandin/pycryptodome)
 
-* 如果**手动下载源码**安装，需要先**自行**安装好上述 Python 库，否则 ykdl 无法安装。
+* 如果**直接下载源码**或**使用 git** 安装，需要先**自行**安装好上述 Python 库，否则 ykdl 无法安装。
 
-* 使用 **pip** 下载源码安装则会**自动**解决 Python 库的依赖。
+* 使用 **pip** 或**使用 pip+git** 下载源码安装则会**自动**解决 Python 库的依赖。
 
 * 由于 `pycrypto` 是 dist-packages，需要先使用系统包管理器（如 apt，yum，dnf，zypper，pacman ……）安装。
 
