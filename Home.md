@@ -68,13 +68,17 @@
 
     &#160;&#160;&#160;&#160;&#160;&#160;可选步骤：`python setup.py install` 安装到系统。
 
-    2.2 使用 pip 下载源码安装：`pip / pip3 install https://github.com/zhangn1985/ykdl/archive/master.zip`
+    2.2 使用 pip 下载源码安装：
+
+    &#160;&#160;&#160;&#160;&#160;&#160;`pip / pip3 install https://github.com/zhangn1985/ykdl/archive/master.zip`
 
     2.3 使用 git：git clone https://github.com/zhangn1985/ykdl.git
 
     &#160;&#160;&#160;&#160;&#160;&#160;可选步骤：`python setup.py install` 安装到系统。
 
-    2.4 使用 pip+git 下载源码安装：`pip / pip3 install git+https://github.com/zhangn1985/ykdl@master`
+    2.4 使用 pip+git 下载源码安装：
+
+    &#160;&#160;&#160;&#160;&#160;&#160;`pip / pip3 install git+https://github.com/zhangn1985/ykdl@master`
 
 ### 升级
 
@@ -84,11 +88,15 @@
 
     &#160;&#160;&#160;&#160;2.1 直接下载 [master.zip](https://github.com/zhangn1985/ykdl/archive/master.zip) 升级：请重复安装时的操作
 
-    &#160;&#160;&#160;&#160;2.2 使用 pip 升级：`pip / pip3 install --upgrade / -U https://github.com/zhangn1985/ykdl/archive/master.zip`
+    &#160;&#160;&#160;&#160;2.2 使用 pip 升级：
+
+    &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;`pip / pip3 install --upgrade / -U https://github.com/zhangn1985/ykdl/archive/master.zip`
 
     &#160;&#160;&#160;&#160;2.3 使用 git 升级：请重复安装时的操作
 
-    &#160;&#160;&#160;&#160;2.4 使用 pip+git 升级：`pip / pip3 install --upgrade / -U git+https://github.com/zhangn1985/ykdl@master`
+    &#160;&#160;&#160;&#160;2.4 使用 pip+git 升级：
+
+    &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;`pip / pip3 install --upgrade / -U git+https://github.com/zhangn1985/ykdl@master`
 
 ## 安装之后的文件分布
 
