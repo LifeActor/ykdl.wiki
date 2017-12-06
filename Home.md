@@ -24,7 +24,7 @@
 
     [pycrypto](https://github.com/dlitz/pycrypto)（Linux 下），Windows 下为 [pycryptodome](https://github.com/Legrandin/pycryptodome)
 
-* 如果**手动下载源码**安装，需要先**手动**安装好上述 Python 库，否则 ykdl 无法安装。
+* 如果**手动下载源码**安装，需要先**自行**安装好上述 Python 库，否则 ykdl 无法安装。
 
 * 使用 **pip** 下载源码安装则会**自动**解决 Python 库的依赖。
 
@@ -70,7 +70,7 @@
 
     2.2 使用 pip 下载源码安装：
 
-    &#160;&#160;&#160;&#160;&#160;&#160;`pip / pip3 install https://github.com/zhangn1985/ykdl/archive/master.zip`
+    `pip / pip3 install https://github.com/zhangn1985/ykdl/archive/master.zip`
 
     2.3 使用 git：git clone https://github.com/zhangn1985/ykdl.git
 
@@ -78,7 +78,7 @@
 
     2.4 使用 pip+git 下载源码安装：
 
-    &#160;&#160;&#160;&#160;&#160;&#160;`pip / pip3 install git+https://github.com/zhangn1985/ykdl@master`
+    `pip / pip3 install git+https://github.com/zhangn1985/ykdl@master`
 
 ### 升级
 
@@ -86,17 +86,17 @@
 
 * **2**. 下载源码安装(使用最新开发版)的，升级请根据所使用的安装方法执行以下命令：
 
-    &#160;&#160;&#160;&#160;2.1 直接下载 [master.zip](https://github.com/zhangn1985/ykdl/archive/master.zip) 升级：请重复安装时的操作
+    2.1 直接下载 [master.zip](https://github.com/zhangn1985/ykdl/archive/master.zip) 升级：请重复安装时的操作
 
-    &#160;&#160;&#160;&#160;2.2 使用 pip 升级：
+    2.2 使用 pip 升级：
 
-    &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;`pip / pip3 install --upgrade / -U https://github.com/zhangn1985/ykdl/archive/master.zip`
+    `pip / pip3 install --upgrade / -U https://github.com/zhangn1985/ykdl/archive/master.zip`
 
-    &#160;&#160;&#160;&#160;2.3 使用 git 升级：请重复安装时的操作
+    2.3 使用 git 升级：请重复安装时的操作
 
-    &#160;&#160;&#160;&#160;2.4 使用 pip+git 升级：
+    2.4 使用 pip+git 升级：
 
-    &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;`pip / pip3 install --upgrade / -U git+https://github.com/zhangn1985/ykdl@master`
+    `pip / pip3 install --upgrade / -U git+https://github.com/zhangn1985/ykdl@master`
 
 ## 安装之后的文件分布
 
