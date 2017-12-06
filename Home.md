@@ -64,7 +64,7 @@
 
     不加`--user`则是安装在系统位置
 
-* **2**. 下载源代码包
+* **2**. 下载源代码包(使用最新开发版)
 
     1)直接下载 [master.zip](https://github.com/zhangn1985/ykdl/archive/master.zip)，解压后使用
 
@@ -82,7 +82,7 @@
 
 * **1**. 通过 pip 安装的，升级只需要在`pip / pip3 install`后边加一个`--upgrade / -U`参数。
 
-* **2**. 下载源码安装的，升级请执行以下命令：
+* **2**. 下载源码安装(使用最新开发版)的，升级请执行以下命令：
 
     `pip / pip3 install --upgrade / -U https://github.com/zhangn1985/ykdl/archive/master.zip`
 
