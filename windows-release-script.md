@@ -1,0 +1,57 @@
+release.bat
+```
+copy C:\Python34\Lib\site-packages\cykdl\__main__.py yk_dl.py
+pyinstaller --additional-hooks-dir hook --onefile --name ykdl_win32 yk_dl.py
+```
+
+hook/hook-Cryto.py
+```
+#-----------------------------------------------------------------------------
+# Copyright (c) 2005-2016, PyInstaller Development Team.
+#
+# Distributed under the terms of the GNU General Public License with exception
+# for distributing bootloader.
+#
+# The full license is in the file COPYING.txt, distributed with this software.
+#-----------------------------------------------------------------------------
+
+"""
+Hook for Cryptodome module: https://pypi.python.org/pypi/pycryptodomex
+
+Tested with Cryptodomex 3.4.2, Python 2.7 & 3.5, Windows
+"""
+
+import os.path
+import glob
+
+from PyInstaller.compat import EXTENSION_SUFFIXES
+from PyInstaller.utils.hooks import get_module_file_attribute
+
+# Include the modules as binaries in a subfolder named like the package.
+# Cryptodome's loader expects to find them inside the package directory for
+# the main module. We cannot use hiddenimports because that would add the
+# modules outside the package.
+
+binaries = []
+binary_module_names = (
+    'Crypto.Cipher',
+    'Crypto.Util',
+    'Crypto.Hash',
+    'Crypto.Protocol',
+)
+
+for module_path in binary_module_names:
+    m_dir = os.path.dirname(get_module_file_attribute(module_path))
+    for ext in EXTENSION_SUFFIXES:
+        module_bin = glob.glob(os.path.join(m_dir, '_*%s' % ext))
+        for f in module_bin:
+            binaries.append((f, module_path.replace('.', '/')))
+```
+
+hook/hook-ykdl.py
+
+```
+from PyInstaller.utils.hooks import collect_submodules
+
+hiddenimports = [x for x in collect_submodules('ykdl') ]
+```
