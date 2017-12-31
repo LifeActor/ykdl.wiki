@@ -28,7 +28,7 @@
 | Miaopai<br>[秒拍](https://www.miaopai.com/) | ✓ | | | |
 | NetEase<br>[网易视频](http://v.163.com/)<br>[网易CC直播](http://cc.163.com/)<br>[网易云音乐](http://music.163.com/) | ✓ | ✓ | ✓ | |
 | Panda<br>[熊猫直播](https://www.panda.tv/)<br>[熊猫星颜](https://xingyan.panda.tv/) | | ✓ | | |
-| [PPTV聚力视频](http://www.pptv.com/) | ✓ | | | |
+| [PPTV聚力视频](http://www.pptv.com/) | ✓ | | |https://github.com/zhangn1985/ykdl/issues/208 |
 | QQ<br>[腾讯视频](https://v.qq.com/) | ✓ | ✓ | | 某些视频下载速度慢，没有修复的好办法 |
 | Quanmin<br>[全民直播](https://www.quanmin.tv/) | | ✓ | | |
 | sina video<br>[新浪视频](http://video.sina.com.cn/) | ✓ | | | |
