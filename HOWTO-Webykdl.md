@@ -12,9 +12,11 @@ webykdl是一个基于Flask的web服务器，通过`POST`实现远程解析和�
 
 ## 安装
 
-通过pip3安装ykdl，通过apt 安装python3-pydbus 或 pip3安装pydbus
+通过pip3安装ykdl/Flask，通过apt 安装python3-pydbus 或 pip3安装pydbus
 
 由于pydbus依赖于glib2.46，请手动更新`gir1.2-glib-2.0` 和 `libglib2.0-0` 
+
+不更新不影响webykdl的使用，但是不能通过dbus播放本地视频。
 
 软件包下载地址（debian/ubuntu）http://ports.ubuntu.com/pool/main/g/gobject-introspection/
 
