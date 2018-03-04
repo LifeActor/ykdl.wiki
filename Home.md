@@ -22,17 +22,11 @@
 
     [m3u8](https://github.com/globocom/m3u8)
 
-    [pycrypto](https://github.com/dlitz/pycrypto)（Linux 下），Windows 下为 [pycryptodome](https://github.com/Legrandin/pycryptodome)
+    [pycryptodome](https://github.com/Legrandin/pycryptodome)
 
 * 如果**直接下载源码**或**使用 git** 安装，需要先**自行**安装好上述 Python 库，否则 ykdl 无法安装。
 
 * 使用 **pip** 或**使用 pip+git** 下载源码安装则会**自动**解决 Python 库的依赖。
-
-* 由于 `pycrypto` 是 dist-packages，需要先使用系统包管理器（如 apt，yum，dnf，zypper，pacman ……）安装。
-
-    否则下载源码安装会失败，使用 pip 安装则会下载 `pycrypto` 的源码编译。
-
-    `pycryptodome` 无上述问题。
 
 * 对于在`Android`上使用`Termux`的用户，由于`pycrypto`和`pycryptodome`均未提供相应平台的 binary，并且在多数情况下无法成功编译通过
 
