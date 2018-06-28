@@ -28,7 +28,7 @@
 
 * 使用 **pip** 或**使用 pip+git** 下载源码安装则会**自动**解决 Python 库的依赖。
 
-* 对于在`Android`上使用`Termux`的用户，由于`pycrypto`和`pycryptodome`均未提供相应平台的 binary，并且在多数情况下无法成功编译通过
+* 对于在`Android`上使用`Termux`的用户，由于`pycryptodome`当前未提供相应平台的 binary，并且在多数情况下无法成功编译通过
 
     如果确实需要安装本项目，可以自行修改 [setup.py](https://github.com/zhangn1985/ykdl/blob/master/setup.py#L26)，去掉`pycryptodome`的依赖（修改后除无法下载网易云音乐外，无其他影响）
 
@@ -45,7 +45,7 @@
   或者 wget https://bootstrap.pypa.io/get-pip.py -O - | python / python3 -
   ```
 
-* **1**. 本项目已经在 [PyPI - the Python Package Index](https://pypi.python.org/pypi) 上注册，可以使用 pip 安装。
+* **1**. 本项目已经在 [PyPI - the Python Package Index](https://pypi.org/) 上注册，可以使用 pip 安装。
 
   ```
   pip install ykdl   <-- Python2 / 默认的 Python
@@ -132,7 +132,7 @@ usage: ykdl [-h] [-l] [-i] [-J] [-F FORMAT] [-o OUTPUT_DIR] [-O OUTPUT_NAME]
             [-j JOBS] [--debug]
             video_urls [video_urls ...]
 
-YouKuDownLoader(ykdl 1.5.4), a video downloader. Forked form you-get
+YouKuDownLoader(ykdl 1.6.1), a video downloader. Forked form you-get
 0.3.34@soimort
 
 positional arguments:
