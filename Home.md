@@ -40,6 +40,8 @@
 
     安装`ffmpeg`的同时会安装`libandroid-glob libflac libgmp libgnutls libidn2 libltdl libmp3lame libnettle libogg libopus libpulseaudio libsndfile libsoxr libunistring libvorbis libvpx libx264 libx265 openal-soft xvidcore`
 
+    安装`python`的同时会安装`gdbm libcrypt libffi libsqlite libutil ncurses-ui-libs`
+
 ### 可以通过以下方法安装使用
 
 
