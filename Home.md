@@ -20,19 +20,25 @@
 
 * 本项目依赖于如下 Python 库：
 
-    [m3u8](https://github.com/globocom/m3u8)
+    [m3u8](https://github.com/globocom/m3u8) (依赖 [iso8601](https://pypi.org/project/iso8601)，`pip`会自动安装)
 
     [pycryptodome](https://github.com/Legrandin/pycryptodome)
 
-* 如果**直接下载源码**或**使用 git** 安装，需要先**自行**安装好上述 Python 库，否则 ykdl 无法安装。
+    [urllib3](https://github.com/urllib3/urllib3)
 
-* 使用 **pip** 或**使用 pip+git** 下载源码安装则会**自动**解决 Python 库的依赖。
+* 如果**直接下载源码**或使用 **git** 安装，需要先**自行**安装好上述 Python 库，否则 ykdl 无法安装。
 
-* 对于在`Android`上使用`Termux`的用户，由于`pycryptodome`当前未提供相应平台的 binary，并且在多数情况下无法成功编译通过
+* 使用 **pip** 或使用 **pip+git** 下载源码安装则会**自动**解决 Python 库的依赖。
 
-    如果确实需要安装本项目，可以自行修改 [setup.py](https://github.com/zhangn1985/ykdl/blob/master/setup.py#L26)，去掉`pycryptodome`的依赖（修改后除无法下载网易云音乐外，无其他影响）
+* 对于在`Android`上使用`Termux`的用户，由于`pycryptodome`当前未提供相应平台的 binary，请先安装编译工具
 
-    具体原因请参考 [#213](https://github.com/zhangn1985/ykdl/issues/213) 及 [#131](https://github.com/zhangn1985/ykdl/issues/131)
+    附上`Termux`下完整的 **Prepation** 安装方法(在 Termux 0.65 下测试通过)
+
+    `pkg install clang ffmpeg getconf python`
+
+    安装`clang`的同时会安装`binutils libandroid-support-dev libllvm ndk-stl ndk-sysroot`
+
+    安装`ffmpeg`的同时会安装`libandroid-glob libflac libgmp libgnutls libidn2 libltdl libmp3lame libnettle libogg libopus libpulseaudio libsndfile libsoxr libunistring libvorbis libvpx libx264 libx265 openal-soft xvidcore`
 
 ### 可以通过以下方法安装使用
 
@@ -44,6 +50,8 @@
 
   或者 wget https://bootstrap.pypa.io/get-pip.py -O - | python / python3 -
   ```
+
+    `Termux`下安装`Python`时会自动安装`pip`
 
 * **1**. 本项目已经在 [PyPI - the Python Package Index](https://pypi.org/) 上注册，可以使用 pip 安装。
 
@@ -106,15 +114,15 @@
 
          ~/.local/lib/python3/site-packages/cykdl
 
-         C:\python34\Lib\site-packages\ykdl\    <--python35/36的位置相似
+         C:\python34\Lib\site-packages\ykdl\    <--python35/36/37的位置相似
 
-         C:\python34\Lib\site-packages\cykdl\   <--python35/36的位置相似
+         C:\python34\Lib\site-packages\cykdl\   <--python35/36/37的位置相似
 ```
 * 可执行文件
 
     通过`setup.py / pip`安装的，Setuptools 会为`cykdl`生成封装脚本或者 Windows 上的`.exe`可执行文件。
 ```
-    C:\python34\Scripts\ykdl.exe       <--Windows，Python35/36的位置相似。
+    C:\python34\Scripts\ykdl.exe       <--Windows，Python35/36/37的位置相似。
 
     /usr/bin/ykdl 或 ~/.local/bin/ykdl <--Linux
 ```
@@ -132,7 +140,7 @@ usage: ykdl [-h] [-l] [-i] [-J] [-F FORMAT] [-o OUTPUT_DIR] [-O OUTPUT_NAME]
             [-j JOBS] [--debug]
             video_urls [video_urls ...]
 
-YouKuDownLoader(ykdl 1.6.1), a video downloader. Forked form you-get
+YouKuDownLoader(ykdl 1.6.3), a video downloader. Forked form you-get
 0.3.34@soimort
 
 positional arguments:
