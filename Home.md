@@ -30,7 +30,7 @@
 
 * 使用 **pip** 或使用 **pip+git** 下载源码安装则会**自动**解决 Python 库的依赖。
 
-* 对于在`Android`上使用`Termux`的用户，由于`pycryptodome`当前未提供相应平台的 binary，请先安装编译工具
+* 对于在`Android`上使用 [Termux](https://termux.com/) 的用户，由于`pycryptodome`当前未提供相应平台的 binary，请先安装编译工具
 
     附上`Termux`下完整的 **Prepation** 安装方法(在 Termux 0.65 下测试通过)
 
@@ -45,7 +45,7 @@
 ### 可以通过以下方法安装使用
 
 
-* **0**. 推荐使用 pip 安装本项目，附可行的 pip 安装方法
+* **0**. 推荐使用 [pip](https://github.com/pypa/pip) 安装本项目，附可行的 pip 安装方法
 
   ```
   curl https://bootstrap.pypa.io/get-pip.py | python / python3
