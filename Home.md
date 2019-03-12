@@ -36,9 +36,9 @@
 
     `pkg install clang ffmpeg getconf python`
 
-    安装`clang`的同时会安装`binutils libandroid-support-dev libllvm ndk-stl ndk-sysroot`
+    安装`clang`的同时会安装`binutils libllvm ndk-sysroot`
 
-    安装`ffmpeg`的同时会安装`libandroid-glob libflac libgmp libgnutls libidn2 libltdl libmp3lame libnettle libogg libopus libpulseaudio libsndfile libsoxr libunistring libvorbis libvpx libx264 libx265 openal-soft xvidcore`
+    安装`ffmpeg`的同时会安装`freetype libandroid-glob libgmp libgnutls libidn2 libmp3lame libnettle libogg libopus libpng libsoxr libunistring libvorbis libvpx libx264 libx265 xvidcore`
 
     安装`python`的同时会安装`gdbm libcrypt libffi libsqlite libutil ncurses-ui-libs`
 
