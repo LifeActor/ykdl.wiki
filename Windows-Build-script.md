@@ -14,7 +14,7 @@ pause
 ```
 1. 请确保已经安装好 PyInstaller
 ```
-pyinstaller --version
+  pyinstaller --version
 ```
 
 2. 注意 Python 的安装位置，如果与脚本中的不一致，请将脚本中的`C:\Python34`修改为 Python 的实际安装位置
