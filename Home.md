@@ -4,7 +4,7 @@
 
 * 基本结构
 
-    YoukuDownLoader 分为两个部分
+  YoukuDownLoader 分为两个部分
 
   **1**. pure Python library module `ykdl`: `<PATH>/ykdl`
 
@@ -14,17 +14,17 @@
 
 ### Prepation
 
-* 本项目部分功能依赖于`ffmpeg`，请确保您已安装`ffmpeg`并将其添加到了系统环境变量的`path`中
+* 本项目部分功能依赖于 [FFmpeg](https://ffmpeg.org/) ，请确保您已安装`ffmpeg`并将其添加到了系统环境变量的`path`中
 
-    Windows 用户可从此处 [Builds - Zeranoe FFmpeg](https://ffmpeg.zeranoe.com/builds/) 下载最新稳定版
+  Windows 用户可从此处 [Builds - Zeranoe FFmpeg](https://ffmpeg.zeranoe.com/builds/) 下载最新稳定版
 
 * 本项目依赖于如下 Python 库：
 
-    [m3u8](https://github.com/globocom/m3u8) (依赖 [iso8601](https://pypi.org/project/iso8601)，`pip`会自动安装)
+  [m3u8](https://github.com/globocom/m3u8) (依赖 [iso8601](https://pypi.org/project/iso8601)，`pip`会自动安装)
 
-    [pycryptodome](https://github.com/Legrandin/pycryptodome)
+  [pycryptodome](https://github.com/Legrandin/pycryptodome)
 
-    [urllib3](https://github.com/urllib3/urllib3)
+  [urllib3](https://github.com/urllib3/urllib3)
 
 * 如果**直接下载源码**或使用 **git** 安装，需要先**自行**安装好上述 Python 库，否则 ykdl 无法安装。
 
@@ -32,57 +32,60 @@
 
 * 对于在`Android`上使用 [Termux](https://termux.com/) 的用户，由于`pycryptodome`当前未提供相应平台的 binary，请先安装编译工具
 
-    附上`Termux`下完整的 **Prepation** 安装方法(在 Termux 0.65 下测试通过)
+  附：`Termux`下完整的 **Prepation** 安装方法(在 Termux 0.65 下测试通过)
+```
+      pkg install clang ffmpeg getconf python
+```
 
-    `pkg install clang ffmpeg getconf python`
+* 安装`clang`的同时会安装`binutils libllvm ndk-sysroot`
 
-    安装`clang`的同时会安装`binutils libllvm ndk-sysroot`
+* 安装`ffmpeg`的同时会安装`freetype libandroid-glob libgmp libgnutls libidn2 libmp3lame libnettle libogg libopus libpng libsoxr libunistring libvorbis libvpx libx264 libx265 xvidcore`
 
-    安装`ffmpeg`的同时会安装`freetype libandroid-glob libgmp libgnutls libidn2 libmp3lame libnettle libogg libopus libpng libsoxr libunistring libvorbis libvpx libx264 libx265 xvidcore`
-
-    安装`python`的同时会安装`gdbm libcrypt libffi libsqlite libutil ncurses-ui-libs`
+* 安装`python`的同时会安装`gdbm libcrypt libffi libsqlite libutil ncurses-ui-libs`
 
 ### 可以通过以下方法安装使用
 
 
 * **0**. 推荐使用 [pip](https://github.com/pypa/pip) 安装本项目，附可行的 pip 安装方法
 
-  ```
-  curl https://bootstrap.pypa.io/get-pip.py | python / python3
+```
+    curl https://bootstrap.pypa.io/get-pip.py | python / python3
+或者
+    wget https://bootstrap.pypa.io/get-pip.py -O - | python / python3 -
+```
 
-  或者 wget https://bootstrap.pypa.io/get-pip.py -O - | python / python3 -
-  ```
-
-    `Termux`下安装`Python`时会自动安装`pip`
+* &#160;&#160;&#160;&#160;`Termux`下安装`Python`时会自动安装`pip`
 
 * **1**. 本项目已经在 [PyPI - the Python Package Index](https://pypi.org/) 上注册，可以使用 pip 安装。
 
-  ```
-  pip install ykdl   <-- Python2 / 默认的 Python
-  pip3 install ykdl  <-- Python3
-  ```
+```
+    pip install ykdl   <-- Python2 / 默认的 Python
+    pip3 install ykdl  <-- Python3
+```
 
-    通常 Linux 用户需要加一个 `--user`参数，这样就不要`sudo`权限
+* &#160;&#160;&#160;&#160;通常 Linux 用户需要加一个 `--user`参数，这样就不要`sudo`权限
 
-    不加`--user`则是安装在系统位置
+* &#160;&#160;&#160;&#160;不加`--user`则是安装在系统位置
 
 * **2**. 下载源代码包(使用最新开发版)
 
-    2.1 直接下载 [master.zip](https://github.com/zhangn1985/ykdl/archive/master.zip)，解压后使用
+* &#160;&#160;&#160;&#160;2.1 直接下载 [master.zip](https://github.com/zhangn1985/ykdl/archive/master.zip) ，解压后使用
 
-    &#160;&#160;&#160;&#160;&#160;&#160;可选步骤：`python setup.py install` 安装到系统。
+* &#160;&#160;&#160;&#160;可选步骤：`python setup.py install` 安装到系统。
 
-    2.2 使用 pip 下载源码安装：
+* &#160;&#160;&#160;&#160;2.2 使用 pip 下载源码安装：
+```
+    pip / pip3 install https://github.com/zhangn1985/ykdl/archive/master.zip
+```
 
-    `pip / pip3 install https://github.com/zhangn1985/ykdl/archive/master.zip`
+* &#160;&#160;&#160;&#160;2.3 使用 git：`git clone https://github.com/zhangn1985/ykdl.git`
 
-    2.3 使用 git：git clone https://github.com/zhangn1985/ykdl.git
+* &#160;&#160;&#160;&#160;可选步骤：`python setup.py install` 安装到系统。
 
-    &#160;&#160;&#160;&#160;&#160;&#160;可选步骤：`python setup.py install` 安装到系统。
-
-    2.4 使用 pip+git 下载源码安装：
-
-    `pip / pip3 install git+https://github.com/zhangn1985/ykdl@master`
+* &#160;&#160;&#160;&#160;2.4 使用 pip+git 下载源码安装：
+```
+    pip / pip3 install git+https://github.com/zhangn1985/ykdl@master
+```
 
 ### 升级
 
@@ -90,41 +93,43 @@
 
 * **2**. 下载源码安装(使用最新开发版)的，升级请根据所使用的安装方法执行以下命令：
 
-    2.1 直接下载 [master.zip](https://github.com/zhangn1985/ykdl/archive/master.zip) 升级：请重复安装时的操作
+* &#160;&#160;&#160;&#160;2.1 直接下载 [master.zip](https://github.com/zhangn1985/ykdl/archive/master.zip) 升级：请重复安装时的操作
 
-    2.2 使用 pip 升级：
+* &#160;&#160;&#160;&#160;2.2 使用 pip 升级：
+```
+    pip / pip3 install --upgrade / -U https://github.com/zhangn1985/ykdl/archive/master.zip
+```
 
-    `pip / pip3 install --upgrade / -U https://github.com/zhangn1985/ykdl/archive/master.zip`
+* &#160;&#160;&#160;&#160;2.3 使用 git 升级：请重复安装时的操作
 
-    2.3 使用 git 升级：请重复安装时的操作
-
-    2.4 使用 pip+git 升级：
-
-    `pip / pip3 install --upgrade / -U git+https://github.com/zhangn1985/ykdl@master`
+* &#160;&#160;&#160;&#160;2.4 使用 pip+git 升级：
+```
+    pip / pip3 install --upgrade / -U git+https://github.com/zhangn1985/ykdl@master
+```
 
 ## 安装之后的文件分布
 
 * `library module`和`可执行 module` 都安装在`PYTHON_LIBRARY_PATH/site-packages`
 
-    例如：
+  例如：
 ```
-         /usr/lib/python3/site-packages/ykdl/
+       /usr/lib/python3/site-packages/ykdl/
 
-         /usr/lib/python3/site-packages/cykdl/
+       /usr/lib/python3/site-packages/cykdl/
 
-         ~/.local/lib/python3/site-packages/ykdl
+       ~/.local/lib/python3/site-packages/ykdl
 
-         ~/.local/lib/python3/site-packages/cykdl
+       ~/.local/lib/python3/site-packages/cykdl
 
-         C:\python34\Lib\site-packages\ykdl\    <--python35/36/37的位置相似
+       C:\Python34\Lib\site-packages\ykdl\    <--Python35/36/37的位置相似
 
-         C:\python34\Lib\site-packages\cykdl\   <--python35/36/37的位置相似
+       C:\Python34\Lib\site-packages\cykdl\   <--Python35/36/37的位置相似
 ```
 * 可执行文件
 
-    通过`setup.py / pip`安装的，Setuptools 会为`cykdl`生成封装脚本或者 Windows 上的`.exe`可执行文件。
+  通过`setup.py / pip`安装的，`Setuptools`会为`cykdl`生成封装脚本或者 Windows 上的`.exe`可执行文件。
 ```
-    C:\python34\Scripts\ykdl.exe       <--Windows，Python35/36/37的位置相似。
+    C:\Python34\Scripts\ykdl.exe       <--Windows，Python35/36/37的位置相似。
 
     /usr/bin/ykdl 或 ~/.local/bin/ykdl <--Linux
 ```
@@ -132,7 +137,7 @@
 
 * 可以在 Windows 的`命令提示符`或者 Linux 的`Terminal`中执行
 
-    `ykdl`或者`python -m cykdl`
+  `ykdl`或者`python -m cykdl`
 
 * 使用帮助
 ```
@@ -189,11 +194,11 @@ optional arguments:
 
 * **系统代理 system proxy settings**
 
-可以在 Windows 的`命令提示符`或者 Linux 的`Terminal`中为`http(s)传输`设置系统代理，方法为
+* 可以在 Windows 的`命令提示符`或者 Linux 的`Terminal`中为`http(s)传输`设置系统代理，方法为
 ```
   set http_proxy=HOST:PORT      <--Windows
   set https_proxy=HOST:PORT     <--Windows
   export http_proxy=HOST:PORT   <--Linux
   export https_proxy=HOST:PORT  <--Linux
 ```
-只对当前窗口有效
+* 只对当前窗口有效
