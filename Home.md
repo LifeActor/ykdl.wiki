@@ -100,7 +100,7 @@
     pip / pip3 install --upgrade / -U https://github.com/zhangn1985/ykdl/archive/master.zip
 ```
 
-* &#160;&#160;&#160;&#160;2.3 使用 git 升级：cd /d path\to\work_crawler && git pull
+* &#160;&#160;&#160;&#160;2.3 使用 git 升级：`cd /d path\to\work_crawler && git pull`
 
 * &#160;&#160;&#160;&#160;2.4 使用 pip+git 升级：
 ```
