@@ -143,8 +143,8 @@
 ```
 ykdl -h
 usage: ykdl [-h] [-l] [-i] [-J] [-F FORMAT] [-o OUTPUT_DIR] [-O OUTPUT_NAME]
-            [-p PLAYER] [--proxy PROXY] [-t TIMEOUT] [--no-merge] [-s START]
-            [-j JOBS] [--debug]
+            [-p PLAYER] [-k] [--proxy PROXY] [-t TIMEOUT] [--no-merge]
+            [-s START] [-j JOBS] [--debug]
             video_urls [video_urls ...]
 
 YouKuDownLoader(ykdl 1.6.3), a video downloader. Forked form you-get
@@ -164,7 +164,7 @@ optional arguments:
   -J, --json            Display info in json format.
                         以 json 格式显示视频信息
   -F FORMAT, --format FORMAT
-                        Video format code.
+                        Video format code, or resolution level 0, 1, ...
                         指定视频的格式代号。参数通常是 TD, HD, SD, LD。默认最高清晰度。具体请看 -i 的输出。
   -o OUTPUT_DIR, --output-dir OUTPUT_DIR
                         Set the output directory for downloaded videos.
@@ -175,6 +175,8 @@ optional arguments:
   -p PLAYER, --player PLAYER
                         Directly play the video with PLAYER like mpv
                         直接使用播放器播放而不是下载，推荐使用[mpv](https://mpv.io)
+  -k, --insecure        Allow insecure server connections when using SSL.
+                        允许不安全的 SSL 连接
   --proxy PROXY         set proxy HOST:PORT for http(s) transfer. default: use
                         system proxy settings
                         为下载指定代理 HOST:PORT(主机名:端口号)，默认使用系统的代理设置
