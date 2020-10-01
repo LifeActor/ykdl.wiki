@@ -16,7 +16,13 @@
 
 * 本项目部分功能依赖于 [FFmpeg](https://ffmpeg.org/) ，请确保您已安装`ffmpeg`并将其添加到了系统环境变量的`path`中
 
-  Windows 用户可从此处 [Builds - Zeranoe FFmpeg](https://ffmpeg.zeranoe.com/builds/) 下载最新稳定版
+  Windows 用户可访问以下链接获取最新稳定版
+
+  当前仅提供64位 https://www.gyan.dev/ffmpeg/builds/
+
+  当前仅提供64位 https://github.com/BtbN/FFmpeg-Builds/releases
+
+  提供64位与32位 https://github.com/AnimMouse/ffmpeg-stable-autobuild/releases
 
 * 本项目依赖于如下 Python 库：
 
