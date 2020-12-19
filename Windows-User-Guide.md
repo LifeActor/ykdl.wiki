@@ -22,6 +22,7 @@
 | ykdl_win32.exe | 32bit | WinXP and later|
 
 ****-VERSION-full.zip 包中内置了 **ffmeg** 和 **mpv** 等依赖程序。
+注意：当前版本不再支持 WinXP。
 
 点击其中的`runme.bat`即可运行程序。
 
