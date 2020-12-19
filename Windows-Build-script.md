@@ -18,4 +18,4 @@ pause
 
 2. 注意 Python 的安装位置，如果与脚本中的不一致，请将脚本中的`C:\Python34`修改为 Python 的实际安装位置
 
-3. 如果需要兼容 Windows XP ，推荐安装使用 [Python 3.4.4](https://www.python.org/downloads/release/python-344/) (Windows x86 MSI installer) 进行打包
+3. 不再兼容 Windows XP。
