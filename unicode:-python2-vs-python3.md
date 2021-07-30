@@ -1,3 +1,6 @@
+现已全部放弃 Python2 支持
+----------------------
+
 unicode，这估计是python2和python3之间最大的区别了。也是python程序兼容 python2/3最大的课题了。
 
 * **为什么用python2跑起来会出现‘Non-ASCII character’ 这个错误？**
