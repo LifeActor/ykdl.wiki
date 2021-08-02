@@ -81,7 +81,8 @@
 
 * &#160;&#160;&#160;&#160;2.2 使用 pip 下载源码安装：
 ```
-    pip / pip3 install https://github.com/zhangn1985/ykdl/archive/master.zip
+    pip install https://github.com/zhangn1985/ykdl/archive/master.zip   <-- Python2 / 默认的 Python
+    pip3 install https://github.com/zhangn1985/ykdl/archive/master.zip  <-- Python3
 ```
 
 * &#160;&#160;&#160;&#160;2.3 使用 git：`git clone https://github.com/zhangn1985/ykdl.git`
@@ -90,7 +91,8 @@
 
 * &#160;&#160;&#160;&#160;2.4 使用 pip+git 下载源码安装：
 ```
-    pip / pip3 install git+https://github.com/zhangn1985/ykdl@master
+    pip install git+https://github.com/zhangn1985/ykdl@master   <-- Python2 / 默认的 Python
+    pip3 install git+https://github.com/zhangn1985/ykdl@master  <-- Python3
 ```
 
 ### 升级
@@ -103,14 +105,16 @@
 
 * &#160;&#160;&#160;&#160;2.2 使用 pip 升级：
 ```
-    pip / pip3 install --upgrade / -U https://github.com/zhangn1985/ykdl/archive/master.zip
+    pip install --upgrade --force-reinstall --no-deps https://github.com/zhangn1985/ykdl/archive/master.zip   <-- Python2 / 默认的 Python
+    pip3 install --upgrade --force-reinstall --no-deps https://github.com/zhangn1985/ykdl/archive/master.zip  <-- Python3
 ```
 
-* &#160;&#160;&#160;&#160;2.3 使用 git 升级：`cd /d path\to\work_crawler && git pull`
+* &#160;&#160;&#160;&#160;2.3 使用 git 升级：`cd /path/to/ykdl && git pull`
 
 * &#160;&#160;&#160;&#160;2.4 使用 pip+git 升级：
 ```
-    pip / pip3 install --upgrade / -U git+https://github.com/zhangn1985/ykdl@master
+    pip install --upgrade --force-reinstall --no-deps git+https://github.com/zhangn1985/ykdl@master   <-- Python2 / 默认的 Python
+    pip3 install --upgrade --force-reinstall --no-deps git+https://github.com/zhangn1985/ykdl@master  <-- Python3
 ```
 
 ## 安装之后的文件分布
@@ -127,15 +131,15 @@
 
        ~/.local/lib/python3/site-packages/cykdl
 
-       C:\Python34\Lib\site-packages\ykdl\    <--Python35/36/37的位置相似
+       C:\Python34\Lib\site-packages\ykdl\    <--Python35/36/37/38/39的位置相似
 
-       C:\Python34\Lib\site-packages\cykdl\   <--Python35/36/37的位置相似
+       C:\Python34\Lib\site-packages\cykdl\   <--Python35/36/37/38/39的位置相似
 ```
 * 可执行文件
 
   通过`setup.py / pip`安装的，`Setuptools`会为`cykdl`生成封装脚本或者 Windows 上的`.exe`可执行文件。
 ```
-    C:\Python34\Scripts\ykdl.exe       <--Windows，Python35/36/37的位置相似。
+    C:\Python34\Scripts\ykdl.exe       <--Windows，Python35/36/37/38/39的位置相似。
 
     /usr/bin/ykdl 或 ~/.local/bin/ykdl <--Linux
 ```
@@ -149,11 +153,13 @@
 ```
 ykdl -h
 usage: ykdl [-h] [-l] [-i] [-J] [-F FORMAT] [-o OUTPUT_DIR] [-O OUTPUT_NAME]
-            [-p PLAYER] [-k] [--proxy PROXY] [-t TIMEOUT] [--no-merge]
-            [-s START] [-j JOBS] [--debug]
+            [-p PLAYER] [-k] [-c APPEND_CERTS [APPEND_CERTS ...]]
+            [--proxy PROXY] [-t TIMEOUT] [--fail-retry-eta FAIL_RETRY_ETA]
+            [--no-fail-confirm] [--no-merge] [--no-sub] [-s START] [-j JOBS]
+            [--debug]
             video_urls [video_urls ...]
 
-YouKuDownLoader(ykdl 1.6.3), a video downloader. Forked form you-get
+YouKuDownLoader(ykdl 1.7.2), a video downloader. Forked from you-get
 0.3.34@soimort
 
 positional arguments:
@@ -183,14 +189,28 @@ optional arguments:
                         直接使用播放器播放而不是下载，推荐使用[mpv](https://mpv.io)
   -k, --insecure        Allow insecure server connections when using SSL.
                         允许不安全的 SSL 连接
+  -c APPEND_CERTS [APPEND_CERTS ...], --append-certs APPEND_CERTS [APPEND_CERTS ...]
+                        Append additional certs, used to verify SSL handshak,
+                        note that video urls can't follow this argument
+                        添加用于 SSL 握手验证的附加证书，请注意此参数仅访问视频页面时有效
   --proxy PROXY         set proxy HOST:PORT for http(s) transfer. default: use
                         system proxy settings
                         为下载指定代理 HOST:PORT(主机名:端口号)，默认使用系统的代理设置
   -t TIMEOUT, --timeout TIMEOUT
                         set socket timeout seconds, default 60s
                         设置网络传输超时时长，单位秒。默认为60秒
+  --fail-retry-eta FAIL_RETRY_ETA
+                        If the number is bigger than ETA, a fail downloading
+                        will be auto retry, default 3600s, set 0 to void it
+                        预设时长，超过此时长后将会自动尝试重建连接下载。
+                        默认为3600秒(60分钟)。若要禁用此项功能请设为0
+  --no-fail-confirm     Do not wait confirm when downloading failed, for run
+                        as tasks (non-blocking)
+                        以任务(Task)方式运行时下载失败无需等待确认(非阻塞)
   --no-merge            do not merge video slides
                         不合并视频分片
+  --no-sub              Do not download subtitles
+                        不下载字幕
   -s START, --start START
                         start from INDEX to play/download playlist
                         配合 -l 使用，从播放列表的第 X 项开始播放。
