@@ -322,8 +322,10 @@ optional arguments:
   --no-sub              Do not download subtitles
                         不下载字幕文件
   -s INDEX_NUM, --start INDEX_NUM
-                        Start from INDEX to play/download playlist
-                        配合 -l 使用，从指定的位置开始播放或下载列表
+                        Start from INDEX to play/download playlist,
+                        default -1, index at media of current URL
+                        配合 --playlist 使用，从指定的位置开始播放或下载列表，
+                        默认值 -1，从当前网址对应的位置开始
   -j NUM, --jobs NUM    Number of jobs for multiprocess download
                         指定最多可同时下载的任务数量
   --debug               Print debug messages from ykdl
