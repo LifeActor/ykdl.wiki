@@ -15,6 +15,6 @@
 
 ### 其他安装方法见 [[Wiki 首页|Home]]
 
-### 在 Windows 7 中使用 32 位 CPython 的用户
+### 在 Windows 7 中使用 32 位 Python 的用户
 因 [PyChakra](https://github.com/zhengrenzhe/PyChakra) 包尺寸过大且不便配置安装依赖，
 请自行安装以保证需要运行 Javascript 脚本的功能可以正常使用。
