@@ -34,6 +34,10 @@
 
     [m3u8](https://github.com/globocom/m3u8) (用于 m3u8 解析)  
     └─[iso8601](https://github.com/micktwomey/pyiso8601)  
+    [jsengine](https://github.com/SeaHOH/jsengine)
+    (用于查找系统内可用的 JS 引擎，并用之运行 JS 脚本)  
+    [colorama](https://github.com/tartley/colorama)
+    (仅用于支持 Windows 系统控制台彩色打印输出，非 Windows 则忽略)  
     ~~[pycryptodome](https://github.com/Legrandin/pycryptodome)
     (加密相关)~~ <暂时无用，移除以节约安装时间>  
 
@@ -41,15 +45,12 @@
 
     \[proxy]: [ExtProxy](https://github.com/SeaHOH/ExtProxy)
     (用于支持 HTTPS 和 SOCKS 代理)  
-    \[js]: [PyChakra](https://github.com/zhengrenzhe/PyChakra)
-    (用于支持 Javascript 脚本运行，如果系统中内置或安装有可用的引擎则忽略)  
-    \[rangefetch]: [urllib3](https://github.com/urllib3/urllib3)
-    (用于支持提供给播放器的分块多线程下载代理，只对限速文件使用)  
-    \[color]: [colorama](https://github.com/tartley/colorama)
-    (用于支持 Windows 系统控制台彩色打印输出，非 Windows 则忽略)  
+    \[br]: [BrotliCFFI](https://github.com/python-hyper/brotlicffi)
+    (用于支持解压缩 Brotli 格式的 HTTP 响应)  
+    \[js]: [quickjs](https://github.com/PetterS/quickjs)
+    (小巧可靠的 Javascript 引擎)  
+    \[net]: [proxy,br]  
     \[all]: 以上所有  
-    \[all-js]: 以上所有，除了 [js]  
-    \[net]: [proxy,rangefetch]  
 
   \* 如果不安装直接使用源码，需要先自行安装好上述 Python 库
      (扩展功能子依赖未列出)，否则 ykdl 无法正常运行。  
@@ -57,9 +58,9 @@
      项目参数和依赖参数之间不能有空格，依赖名称以逗号分割同样不能有空格  
 
     ```console
-    pip3 install ykdl[all-js]                    <-- 包名
+    pip3 install ykdl[all]                    <-- 包名
     pip3 install <PATH>/ykdl.zip[net]            <-- 压缩包
-    pip3 install <PATH>/ykdl[proxy,color]        <-- 文件夹
+    pip3 install <PATH>/ykdl[proxy,js]        <-- 文件夹
     ```
 
 * Android 上的 [Termux](https://termux.com/) (以下内容在 Termux 0.117 下测试通过)
@@ -264,12 +265,13 @@ usage: ykdl.py [-h] [-l] [-i] [-J] [-F FORMAT] [-o OUTPUT_DIR]
                [--no-sub] [-s INDEX_NUM] [-j NUM] [--debug]
                video_urls [video_urls ...]
 
-YouKuDownLoader(ykdl 1.8.0a), a video downloader. Forked from you-get
+YouKuDownLoader(ykdl 1.8.1), a video downloader. Forked from you-get
 0.3.34@soimort
 
 positional arguments:
   video_urls            video urls
                         要下载视频的网址，包含特殊符号时请用引号包裹
+                        留空时进入交互模式
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -280,6 +282,8 @@ optional arguments:
                         只显示视频信息而不进行下载
   -J, --json            Display info in json format
                         以 json 格式显示视频信息
+  -a, --show-all        Display all available video format before downloading
+                        下载前显示所有可用的视频格式
   -F FORMAT, --format FORMAT
                         Video format code, or resolution level 0, 1, ...
                         指定视频格式代码 (具体查看 -i 输出)或级别，默认最高清晰度
@@ -321,6 +325,8 @@ optional arguments:
                         不合并视频分片
   --no-sub              Do not download subtitles
                         不下载字幕文件
+  --no-http-cache       Do not allow HTTP cache
+                        不使用 HTTP 缓存
   -s INDEX_NUM, --start INDEX_NUM
                         Start from INDEX to play/download playlist,
                         default -1, index at media of current URL
